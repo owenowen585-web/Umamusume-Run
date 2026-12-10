@@ -1,0 +1,148 @@
+[gd_scene format=3 uid="uid://bjclwcpg3mwg"]
+
+[ext_resource type="Script" uid="uid://dh1n6hl04d4wl" path="res://popupmivideo.gd" id="1"]
+[ext_resource type="FontFile" uid="uid://cd3xpffdp1net" path="res://Assets/Font/Montserrat-Bold.ttf" id="2"]
+[ext_resource type="Texture2D" uid="uid://dbfpk63lq8716" path="res://Assets/Gifs/agnessip.png" id="3"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xwklb"]
+bg_color = Color(0, 0, 0, 0.6666667)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bfqk7"]
+atlas = ExtResource("3")
+region = Rect2(0, 0, 498, 498)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4b58w"]
+atlas = ExtResource("3")
+region = Rect2(498, 0, 498, 498)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kjnh8"]
+atlas = ExtResource("3")
+region = Rect2(996, 0, 498, 498)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mss1e"]
+atlas = ExtResource("3")
+region = Rect2(1494, 0, 498, 498)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q3kg3"]
+atlas = ExtResource("3")
+region = Rect2(1992, 0, 498, 498)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dd7bg"]
+atlas = ExtResource("3")
+region = Rect2(2490, 0, 498, 498)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n06cy"]
+atlas = ExtResource("3")
+region = Rect2(2988, 0, 498, 498)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rygsx"]
+atlas = ExtResource("3")
+region = Rect2(3486, 0, 498, 498)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cahtm"]
+atlas = ExtResource("3")
+region = Rect2(3984, 0, 498, 498)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lrdwc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bfqk7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4b58w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kjnh8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mss1e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q3kg3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dd7bg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n06cy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rygsx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cahtm")
+}],
+"loop": true,
+"name": &"v",
+"speed": 20.0
+}]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lujgq"]
+bg_color = Color(0.90588236, 0.29803923, 0.23529412, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qlyhu"]
+bg_color = Color(0.29803923, 0.6862745, 0.3137255, 1)
+
+[node name="Popupmivideo" type="Panel" unique_id=954246757]
+offset_right = 680.0
+offset_bottom = 644.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_xwklb")
+script = ExtResource("1")
+
+[node name="Label" type="Label" parent="." unique_id=797381260]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -339.0
+offset_top = 17.0
+offset_right = 341.0
+offset_bottom = 120.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 40
+text = "Este es un video especial
+por parte de DmOwen"
+horizontal_alignment = 1
+
+[node name="v" type="AnimatedSprite2D" parent="." unique_id=929980315]
+position = Vector2(349, 335.00003)
+scale = Vector2(0.7872151, 0.8088634)
+sprite_frames = SubResource("SpriteFrames_lrdwc")
+animation = &"v"
+frame_progress = 0.8608008
+
+[node name="Cancelar" type="Button" parent="." unique_id=1127246021]
+layout_mode = 0
+offset_left = 100.0
+offset_top = 556.0
+offset_right = 300.0
+offset_bottom = 626.0
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_lujgq")
+text = "No"
+
+[node name="Confirmar" type="Button" parent="." unique_id=779573283]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -270.0
+offset_top = -90.0
+offset_right = -70.0
+offset_bottom = -20.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_qlyhu")
+text = "Lo ocupo"
+
+[connection signal="pressed" from="Cancelar" to="." method="_on_cancelar_pressed"]
+[connection signal="pressed" from="Confirmar" to="." method="_on_confirmar_pressed"]

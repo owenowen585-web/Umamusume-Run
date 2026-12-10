@@ -1,0 +1,235 @@
+[gd_scene format=3 uid="uid://dh8svjd247fmf"]
+
+[ext_resource type="Script" uid="uid://dijyjn5bbjqe0" path="res://popup_volumen.gd" id="1"]
+[ext_resource type="FontFile" uid="uid://cd3xpffdp1net" path="res://Assets/Font/Montserrat-Bold.ttf" id="2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xwklb"]
+bg_color = Color(0, 0, 0, 0.78431374)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lujgq"]
+bg_color = Color(0.90588236, 0.29803923, 0.23529412, 1)
+
+[node name="PopupVolumen" type="Panel" unique_id=954246757]
+offset_right = 680.0
+offset_bottom = 680.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_xwklb")
+script = ExtResource("1")
+
+[node name="Label" type="Label" parent="." unique_id=797381260]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -339.0
+offset_top = 28.0
+offset_right = 341.0
+offset_bottom = 84.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 40
+text = "Configura el volumen
+de la musica de fondo"
+horizontal_alignment = 1
+
+[node name="Cancelar" type="Button" parent="." unique_id=1127246021]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -100.0
+offset_top = -96.0
+offset_right = 100.0
+offset_bottom = -26.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_lujgq")
+text = "Cerrar"
+
+[node name="Inicio" type="HSlider" parent="." unique_id=1824883984]
+layout_mode = 0
+offset_left = 84.0
+offset_top = 242.0
+offset_right = 350.0
+offset_bottom = 261.0
+scale = Vector2(2, 2)
+step = 20.0
+value = 40.0
+
+[node name="Principal" type="HSlider" parent="." unique_id=1139158717]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -253.5
+offset_top = 39.5
+offset_right = 7.75
+offset_bottom = 58.5
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2, 2)
+step = 20.0
+value = 40.0
+
+[node name="Carrera" type="HSlider" parent="." unique_id=907472330]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -253.5
+offset_top = 179.5
+offset_right = 8.75
+offset_bottom = 198.5
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2, 2)
+step = 20.0
+value = 40.0
+
+[node name="Label3" type="Label" parent="." unique_id=1487031953]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -337.0
+offset_top = 291.0
+offset_right = 343.0
+offset_bottom = 323.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 25
+text = "Musica de Menu"
+horizontal_alignment = 1
+
+[node name="Label5" type="Label" parent="." unique_id=1788884348]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -272.0
+offset_top = 201.0
+offset_right = -217.0
+offset_bottom = 233.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 25
+text = "Min."
+horizontal_alignment = 1
+
+[node name="Label8" type="Label" parent="." unique_id=103095851]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 227.0
+offset_top = 201.0
+offset_right = 288.0
+offset_bottom = 233.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 25
+text = "Max."
+horizontal_alignment = 1
+
+[node name="Label4" type="Label" parent="." unique_id=408544818]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -338.0
+offset_top = 446.0
+offset_right = 342.0
+offset_bottom = 478.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 25
+text = "Musica de Carreras"
+horizontal_alignment = 1
+
+[node name="Label6" type="Label" parent="." unique_id=1913490889]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -272.0
+offset_top = 331.0
+offset_right = -217.0
+offset_bottom = 363.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 25
+text = "Min."
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=1141552940]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -336.0
+offset_top = 161.0
+offset_right = 344.0
+offset_bottom = 193.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 25
+text = "Musica de Inicio de Sesión"
+horizontal_alignment = 1
+
+[node name="Label7" type="Label" parent="." unique_id=783591438]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -272.0
+offset_top = 484.0
+offset_right = -217.0
+offset_bottom = 516.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 25
+text = "Min."
+horizontal_alignment = 1
+
+[node name="Label9" type="Label" parent="." unique_id=70961530]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 227.0
+offset_top = 336.0
+offset_right = 288.0
+offset_bottom = 368.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 25
+text = "Max."
+horizontal_alignment = 1
+
+[node name="Label10" type="Label" parent="." unique_id=1781074026]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 227.0
+offset_top = 481.0
+offset_right = 288.0
+offset_bottom = 513.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 25
+text = "Max."
+horizontal_alignment = 1
+
+[connection signal="pressed" from="Cancelar" to="." method="_on_cancelar_pressed"]
+[connection signal="value_changed" from="Inicio" to="." method="_on_inicio_value_changed"]
+[connection signal="value_changed" from="Principal" to="." method="_on_principal_value_changed"]
+[connection signal="value_changed" from="Carrera" to="." method="_on_carrera_value_changed"]

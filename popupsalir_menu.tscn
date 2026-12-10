@@ -1,0 +1,312 @@
+[gd_scene format=3 uid="uid://bg5rerpfiy5eb"]
+
+[ext_resource type="Script" uid="uid://cf22c5taawoe7" path="res://popupsalir_menu.gd" id="1"]
+[ext_resource type="FontFile" uid="uid://cd3xpffdp1net" path="res://Assets/Font/Montserrat-Bold.ttf" id="2"]
+[ext_resource type="Texture2D" uid="uid://b1i0jsy1jmqe5" path="res://Assets/Gifs/agnessalircarrera.png" id="3"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sksgc"]
+bg_color = Color(0, 0, 0, 0.7058824)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_o0u17"]
+bg_color = Color(0.90588236, 0.29803923, 0.23529412, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1nde3"]
+bg_color = Color(0.29803923, 0.6862745, 0.3137255, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3w22f"]
+atlas = ExtResource("3")
+region = Rect2(0, 0, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b47aq"]
+atlas = ExtResource("3")
+region = Rect2(400, 0, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a4500"]
+atlas = ExtResource("3")
+region = Rect2(800, 0, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_41qym"]
+atlas = ExtResource("3")
+region = Rect2(1200, 0, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bp4v3"]
+atlas = ExtResource("3")
+region = Rect2(1600, 0, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u66cg"]
+atlas = ExtResource("3")
+region = Rect2(2000, 0, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hkyvy"]
+atlas = ExtResource("3")
+region = Rect2(2400, 0, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q0e20"]
+atlas = ExtResource("3")
+region = Rect2(2800, 0, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pnyy5"]
+atlas = ExtResource("3")
+region = Rect2(3200, 0, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ylmds"]
+atlas = ExtResource("3")
+region = Rect2(3600, 0, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dckm1"]
+atlas = ExtResource("3")
+region = Rect2(0, 400, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_at1s4"]
+atlas = ExtResource("3")
+region = Rect2(400, 400, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v86fu"]
+atlas = ExtResource("3")
+region = Rect2(800, 400, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ksm6g"]
+atlas = ExtResource("3")
+region = Rect2(1200, 400, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_et48w"]
+atlas = ExtResource("3")
+region = Rect2(1600, 400, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wa2vc"]
+atlas = ExtResource("3")
+region = Rect2(2000, 400, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rx2rw"]
+atlas = ExtResource("3")
+region = Rect2(2400, 400, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_atgwx"]
+atlas = ExtResource("3")
+region = Rect2(2800, 400, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5lprx"]
+atlas = ExtResource("3")
+region = Rect2(3200, 400, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8h5wb"]
+atlas = ExtResource("3")
+region = Rect2(3600, 400, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_asns2"]
+atlas = ExtResource("3")
+region = Rect2(0, 800, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vgipx"]
+atlas = ExtResource("3")
+region = Rect2(400, 800, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qkr6d"]
+atlas = ExtResource("3")
+region = Rect2(800, 800, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ugbj1"]
+atlas = ExtResource("3")
+region = Rect2(1200, 800, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w50hh"]
+atlas = ExtResource("3")
+region = Rect2(1600, 800, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ckxr3"]
+atlas = ExtResource("3")
+region = Rect2(2000, 800, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rm30u"]
+atlas = ExtResource("3")
+region = Rect2(2400, 800, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f466x"]
+atlas = ExtResource("3")
+region = Rect2(2800, 800, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1415r"]
+atlas = ExtResource("3")
+region = Rect2(3200, 800, 400, 400)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uafo2"]
+atlas = ExtResource("3")
+region = Rect2(3600, 800, 400, 400)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_66556"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3w22f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b47aq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a4500")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_41qym")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bp4v3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u66cg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hkyvy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q0e20")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pnyy5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ylmds")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dckm1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_at1s4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v86fu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ksm6g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_et48w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wa2vc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rx2rw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_atgwx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5lprx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8h5wb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_asns2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vgipx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qkr6d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ugbj1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w50hh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ckxr3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rm30u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f466x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1415r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uafo2")
+}],
+"loop": true,
+"name": &"SalirPausa",
+"speed": 15.0
+}]
+
+[node name="PopupsalirMenu" type="Panel" unique_id=1094354946]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -340.0
+offset_top = -339.02905
+offset_right = 340.0
+offset_bottom = 339.02905
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_sksgc")
+script = ExtResource("1")
+
+[node name="Label" type="Label" parent="." unique_id=1510700331]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -362.5
+offset_top = 2.999998
+offset_right = 362.5
+offset_bottom = 195.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 40
+text = "¿Regresar al Menu rincipal?
+Si sales no obtendras las 
+recompensas de la carrera"
+horizontal_alignment = 1
+
+[node name="Cancelar" type="Button" parent="." unique_id=914576980]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -252.0
+offset_top = 237.75
+offset_right = -52.0
+offset_bottom = 307.75
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_o0u17")
+text = "Cancelar
+"
+
+[node name="Confirmar" type="Button" parent="." unique_id=1261974268]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -284.0
+offset_top = -104.0
+offset_right = -84.0
+offset_bottom = -34.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_1nde3")
+text = "Sip "
+
+[node name="SalirPausa" type="AnimatedSprite2D" parent="." unique_id=1581780760]
+position = Vector2(347.4215, 365.92142)
+scale = Vector2(0.9173555, 0.9173555)
+sprite_frames = SubResource("SpriteFrames_66556")
+animation = &"SalirPausa"
+frame_progress = 0.63549036
+
+[connection signal="pressed" from="Cancelar" to="." method="_on_cancelar_pressed"]
+[connection signal="pressed" from="Confirmar" to="." method="_on_confirmar_pressed"]

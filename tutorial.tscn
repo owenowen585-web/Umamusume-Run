@@ -1,0 +1,175 @@
+[gd_scene format=3 uid="uid://bhpmjqjehr6k8"]
+
+[ext_resource type="Script" uid="uid://bb5tjqgah1iva" path="res://tutorial.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://uw6b10bxhpuf" path="res://Assets/Menu/tutorial.png" id="2"]
+[ext_resource type="FontFile" uid="uid://cd3xpffdp1net" path="res://Assets/Font/Montserrat-Bold.ttf" id="3"]
+[ext_resource type="Script" uid="uid://colbokxccrikn" path="res://regresar_tutorial.gd" id="4"]
+[ext_resource type="Texture2D" uid="uid://b4pcwccca6h6u" path="res://Assets/Tutorial/tutorial.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://blo42mc0ua57y" path="res://Assets/Tutorial/Oguri Cap.jpg" id="6"]
+[ext_resource type="Texture2D" uid="uid://ci6tph0gjtenk" path="res://Assets/Tutorial/AgnesTachyonChibi1.webp" id="7"]
+[ext_resource type="Texture2D" uid="uid://jut2qq8an2gs" path="res://Assets/Tutorial/GoldShipChibi1.webp" id="8"]
+[ext_resource type="Texture2D" uid="uid://8yq053g0kusx" path="res://Assets/Tutorial/OguriCapChibi1.webp" id="9"]
+[ext_resource type="Texture2D" uid="uid://e7xcy042jdya" path="res://Assets/Tutorial/SatonoDiamondChibi1.webp" id="10"]
+[ext_resource type="Texture2D" uid="uid://bfnxxh8ilpcka" path="res://Assets/Tutorial/SpecialWeekChibi1.webp" id="11"]
+[ext_resource type="Texture2D" uid="uid://cn6eo0m8evlmi" path="res://Assets/Tutorial/KitasanBlackChibi1.webp" id="12"]
+[ext_resource type="PackedScene" uid="uid://c67k76mvjkw0t" path="res://popuptuto.tscn" id="13"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rwowx"]
+bg_color = Color(0.9607843, 0.7254902, 0.2509804, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hu44a"]
+bg_color = Color(0, 0, 0, 0.5882353)
+
+[node name="Tutorial" type="Control" unique_id=306999199]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=57501725]
+layout_mode = 0
+offset_left = -1.0000305
+offset_top = -0.9999995
+offset_right = 1079.0
+offset_bottom = 1103.138
+scale = Vector2(1.45, 1.45)
+texture = ExtResource("2")
+
+[node name="regresar tutorial" type="Button" parent="." unique_id=727472061]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -80.0
+offset_right = 220.0
+grow_vertical = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_rwowx")
+text = "Regresar"
+script = ExtResource("4")
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=783194049]
+layout_mode = 0
+offset_top = 20.000002
+offset_right = 2771.0
+offset_bottom = 388.0
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("5")
+
+[node name="Label" type="Label" parent="." unique_id=967756102]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -362.0
+offset_top = 343.0
+offset_right = 362.0
+offset_bottom = 446.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_hu44a")
+text = "Presiona la imagen para poder 
+ir a ver el tutorial"
+horizontal_alignment = 1
+
+[node name="Label" type="Label" parent="Label" unique_id=1564366296]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -363.0
+offset_top = 678.0
+offset_right = 360.0
+offset_bottom = 887.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_hu44a")
+text = "Atencion:
+-En cada pantalla se dara una 
+pista de lo que puedes hacer,
+como a la vez instrucciones"
+horizontal_alignment = 1
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=1939454319]
+layout_mode = 0
+offset_left = 158.0
+offset_top = 538.0
+offset_right = 894.0
+offset_bottom = 1332.0
+scale = Vector2(0.5, 0.5)
+texture_normal = ExtResource("6")
+
+[node name="TextureRect3" type="TextureRect" parent="." unique_id=55095806]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 85.0
+offset_right = 261.0
+offset_bottom = 341.0
+texture = ExtResource("7")
+
+[node name="TextureRect4" type="TextureRect" parent="." unique_id=326023637]
+layout_mode = 0
+offset_left = 467.0
+offset_top = 90.0
+offset_right = 723.0
+offset_bottom = 346.0
+texture = ExtResource("8")
+flip_h = true
+
+[node name="TextureRect5" type="TextureRect" parent="." unique_id=1698445355]
+layout_mode = 0
+offset_left = 249.0
+offset_top = 85.0
+offset_right = 505.0
+offset_bottom = 341.0
+texture = ExtResource("9")
+
+[node name="TextureRect6" type="TextureRect" parent="." unique_id=1755284490]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 1238.0
+offset_right = 261.0
+offset_bottom = 1494.0
+texture = ExtResource("10")
+
+[node name="TextureRect7" type="TextureRect" parent="." unique_id=466835371]
+layout_mode = 0
+offset_left = 218.0
+offset_top = 1248.0
+offset_right = 474.0
+offset_bottom = 1504.0
+texture = ExtResource("11")
+flip_h = true
+
+[node name="TextureRect8" type="TextureRect" parent="." unique_id=922073057]
+layout_mode = 0
+offset_left = 467.0
+offset_top = 1249.0
+offset_right = 723.0
+offset_bottom = 1505.0
+texture = ExtResource("12")
+flip_h = true
+
+[node name="Popuptuto" parent="." unique_id=954246757 instance=ExtResource("13")]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -340.0
+offset_top = -322.0
+offset_right = 340.0
+offset_bottom = 322.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[connection signal="pressed" from="TextureButton" to="." method="_on_texture_button_pressed"]

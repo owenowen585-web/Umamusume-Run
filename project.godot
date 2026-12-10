@@ -1,0 +1,45 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="UmamusumeRun"
+run/main_scene="uid://bsn8fnni3jwcv"
+config/features=PackedStringArray("4.7", "Mobile")
+config/icon="uid://dvvvd663lf516"
+
+[autoload]
+
+Network="*uid://dwh2juubjq4oc"
+GachaManager="*uid://dbrce1tl6cjek"
+CarreraManager="*uid://cvqmc582chp00"
+MusicManager="*uid://cjinrm7f27dd5"
+
+[display]
+
+window/size/viewport_width=720
+window/size/viewport_height=1600
+window/stretch/mode="viewport"
+window/handheld/orientation=1
+
+[editor_overrides]
+
+text_editor/behavior/indent/type=0
+text_editor/behavior/indent/size=4
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"
+renderer/rendering_method="mobile"
+textures/vram_compression/import_etc2_astc=true
