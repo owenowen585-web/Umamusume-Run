@@ -1,4 +1,4 @@
-# Umamusume Run — Remake Multiplataforma & Edición Android
+# Umamusume Run — Videojuego Multiplataforma & Edición Android
 
 Videojuego de carreras y gestión de progresión inspirado en la franquicia *Umamusume: Pretty Derby*, desarrollado originalmente para dispositivos Android nativos en **Kotlin** y migrado a una versión multiplataforma expandida (PC / Móvil) en **Godot Engine 4** con sincronización en la nube.
 
