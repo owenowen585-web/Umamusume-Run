@@ -15,7 +15,7 @@ Videojuego de carreras y gestión de progresión inspirado en la franquicia *Uma
 
 ---
 
-## 🛠️ Stack Tecnológico
+## Stack Tecnológico
 
 * **Motor de Juego (Remake):** Godot Engine 4.6 (GDScript)
 * **Versión Original Móvil:** Android Studio / Kotlin
