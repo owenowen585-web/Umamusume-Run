@@ -1,0 +1,272 @@
+[gd_scene format=3 uid="uid://bkgm4co4sisyi"]
+
+[ext_resource type="Script" uid="uid://cnjrktfgnoyy2" path="res://menu.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://u1gouryc3kes" path="res://umamusumes.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://blgc0r1vpae5g" path="res://carreras.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://bmqlmid4jk3vn" path="res://gacha.tscn" id="4"]
+[ext_resource type="FontFile" uid="uid://cd3xpffdp1net" path="res://Assets/Font/Montserrat-Bold.ttf" id="5"]
+[ext_resource type="PackedScene" uid="uid://bf37hoar6e2og" path="res://tiendadecambio.tscn" id="6"]
+[ext_resource type="Texture2D" uid="uid://btfr42uva2krv" path="res://Assets/Menu/MenuHam.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://b11wcshvfaqqj" path="res://Assets/Menu/Umas.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://5x0t2lpmxkol" path="res://Assets/Menu/Umas2.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://becbjn4n02pyd" path="res://Assets/Menu/Carreras.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://b7tl1pgdx1l6k" path="res://Assets/Menu/Carreras2.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://cs23sm4jxla0d" path="res://Assets/Menu/Gacha.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://cw2k5yve8p8rm" path="res://Assets/Menu/Gacha2.png" id="13"]
+[ext_resource type="PackedScene" uid="uid://cu1u14ycl3w86" path="res://popup_cerrar_sesion.tscn" id="14"]
+[ext_resource type="PackedScene" uid="uid://dh8svjd247fmf" path="res://popup_volumen.tscn" id="15"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jspdm"]
+bg_color = Color(0.98039216, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oxnod"]
+bg_color = Color(0.98039216, 0, 0, 1)
+
+[sub_resource type="Theme" id="Theme_ytr4m"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kk3ma"]
+bg_color = Color(0.5137255, 0.8117647, 0.039215688, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nrnbx"]
+bg_color = Color(0.38620856, 0.07445767, 0.031650037, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_iqepy"]
+bg_color = Color(0.91764706, 0, 0, 1)
+
+[node name="Menu" type="Control" unique_id=349916836]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Umamusumes" parent="." unique_id=1577741967 instance=ExtResource("2")]
+layout_mode = 1
+
+[node name="Carreras" parent="." unique_id=958445003 instance=ExtResource("3")]
+visible = false
+layout_mode = 1
+
+[node name="Gacha" parent="." unique_id=1891005459 instance=ExtResource("4")]
+visible = false
+layout_mode = 1
+
+[node name="Irtienda" type="Button" parent="Gacha" unique_id=869721983]
+layout_mode = 0
+offset_left = 489.0
+offset_top = 1283.0
+offset_right = 719.0
+offset_bottom = 1383.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("5")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_jspdm")
+text = "Tienda De 
+Cambio"
+
+[node name="Tiendadecambio" parent="." unique_id=381785870 instance=ExtResource("6")]
+visible = false
+layout_mode = 1
+
+[node name="gacharegreso" type="Button" parent="Tiendadecambio" unique_id=439029557]
+layout_mode = 0
+offset_left = 263.0
+offset_top = 1326.0
+offset_right = 460.0
+offset_bottom = 1408.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("5")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_oxnod")
+text = "Regresar"
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=220829092]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -358.5
+offset_top = -155.0
+offset_right = 358.5
+grow_horizontal = 2
+grow_vertical = 0
+color = Color(0.5137255, 0.8117647, 0.039215688, 1)
+
+[node name="Hambur" type="Button" parent="." unique_id=1342367374]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -158.0
+offset_bottom = 158.0
+grow_horizontal = 0
+icon = ExtResource("7")
+flat = true
+
+[node name="Botones_menu" type="HBoxContainer" parent="." unique_id=2101645661]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -359.5
+offset_top = -155.0
+offset_right = 359.5
+grow_horizontal = 2
+grow_vertical = 0
+theme = SubResource("Theme_ytr4m")
+theme_override_constants/separation = 43
+
+[node name="Umas" type="TextureButton" parent="Botones_menu" unique_id=1443481085]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 5
+localize_numeral_system = false
+toggle_mode = true
+texture_normal = ExtResource("8")
+texture_pressed = ExtResource("9")
+stretch_mode = 3
+
+[node name="Label" type="Label" parent="Botones_menu/Umas" unique_id=1460525327]
+layout_mode = 0
+offset_left = 19.5
+offset_top = 119.0
+offset_right = 196.5
+offset_bottom = 151.0
+theme_override_fonts/font = ExtResource("5")
+theme_override_font_sizes/font_size = 25
+text = "Umamusume"
+
+[node name="Carreras" type="TextureButton" parent="Botones_menu" unique_id=2019439167]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 5
+localize_numeral_system = false
+toggle_mode = true
+texture_normal = ExtResource("10")
+texture_pressed = ExtResource("11")
+stretch_mode = 3
+
+[node name="Label" type="Label" parent="Botones_menu/Carreras" unique_id=1263594905]
+layout_mode = 0
+offset_left = 48.5
+offset_top = 118.0
+offset_right = 162.5
+offset_bottom = 150.0
+theme_override_fonts/font = ExtResource("5")
+theme_override_font_sizes/font_size = 25
+text = "Carreras"
+
+[node name="Gacha" type="TextureButton" parent="Botones_menu" unique_id=1182478475]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 5
+localize_numeral_system = false
+toggle_mode = true
+texture_normal = ExtResource("12")
+texture_pressed = ExtResource("13")
+stretch_mode = 3
+
+[node name="Label" type="Label" parent="Botones_menu/Gacha" unique_id=249163741]
+layout_mode = 0
+offset_left = 64.5
+offset_top = 117.0
+offset_right = 148.5
+offset_bottom = 149.0
+theme_override_fonts/font = ExtResource("5")
+theme_override_font_sizes/font_size = 25
+text = "Gacha"
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1771063883]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -173.0
+offset_top = 157.0
+offset_bottom = 513.0
+grow_horizontal = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=1414613187]
+layout_mode = 2
+
+[node name="Tutorial" type="Button" parent="PanelContainer/VBoxContainer" unique_id=1121300858]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("5")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_kk3ma")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_nrnbx")
+text = "Tutorial :)"
+
+[node name="Perfil" type="Button" parent="PanelContainer/VBoxContainer" unique_id=1737609967]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("5")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_kk3ma")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_nrnbx")
+text = "Perfil 
+Entrenador"
+
+[node name="Volumen" type="Button" parent="PanelContainer/VBoxContainer" unique_id=2077249975]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("5")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_kk3ma")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_nrnbx")
+text = "Volumen
+"
+
+[node name="Cerrar" type="Button" parent="PanelContainer/VBoxContainer" unique_id=222281404]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("5")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_iqepy")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_nrnbx")
+text = "Cerrar Sesión"
+
+[node name="PopupCerrarSesion" parent="." unique_id=954246757 instance=ExtResource("14")]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -340.0
+offset_top = -340.0
+offset_right = 340.0
+offset_bottom = 340.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PopupVolumen" parent="." unique_id=1427274722 instance=ExtResource("15")]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -340.0
+offset_top = -340.0
+offset_right = 340.0
+offset_bottom = 340.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[connection signal="pressed" from="Gacha/Irtienda" to="." method="_on_tienda_2_pressed"]
+[connection signal="pressed" from="Tiendadecambio/gacharegreso" to="." method="_on_gacharegreso_pressed"]
+[connection signal="pressed" from="Hambur" to="." method="_on_hambur_pressed"]
+[connection signal="pressed" from="PanelContainer/VBoxContainer/Volumen" to="." method="_on_volumen_pressed"]

@@ -1,0 +1,325 @@
+[gd_scene format=3 uid="uid://bsn8fnni3jwcv"]
+
+[ext_resource type="Texture2D" uid="uid://dp1i7jl6t365r" path="res://Assets/Menu/Iniciosecion.jpg" id="1"]
+[ext_resource type="Texture2D" uid="uid://ccuqbxfthxt0y" path="res://Assets/Menu/trainer.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://drvr3w71a75jc" path="res://Assets/Menu/umamusumerun.png" id="3"]
+[ext_resource type="FontFile" uid="uid://cd3xpffdp1net" path="res://Assets/Font/Montserrat-Bold.ttf" id="4"]
+[ext_resource type="Script" uid="uid://d4llj5hdguqmn" path="res://registro.gd" id="5"]
+[ext_resource type="Script" uid="uid://bowfvya6vlmbs" path="res://confirmar.gd" id="6"]
+[ext_resource type="Texture2D" uid="uid://djorbof3dw8sw" path="res://Assets/Menu/flechita.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://dp8w083ygt6ne" path="res://Assets/creditos/Creditos.png" id="8"]
+[ext_resource type="Script" uid="uid://c1pqw1bywg3t8" path="res://creditos.gd" id="9"]
+[ext_resource type="Texture2D" uid="uid://b8k76i76abjcu" path="res://Assets/creditos/DIO (Commissions Closed) (@orangekaboccha_) on X.png" id="10"]
+[ext_resource type="Script" uid="uid://bh3risgodmggu" path="res://video.gd" id="11"]
+[ext_resource type="PackedScene" uid="uid://dj4jmqokryt0j" path="res://popup_error_datos.tscn" id="12"]
+[ext_resource type="PackedScene" uid="uid://cvfv8obnrtqcl" path="res://popup_inicio_sesion.tscn" id="13"]
+[ext_resource type="PackedScene" uid="uid://dcpuwxdjpmm4u" path="res://popup_usuario_inexistente.tscn" id="14"]
+[ext_resource type="PackedScene" uid="uid://csevowovxaf1x" path="res://popup_datos_faltantes.tscn" id="15"]
+[ext_resource type="PackedScene" uid="uid://dufub0r851060" path="res://popup_usuario_activo.tscn" id="16"]
+[ext_resource type="PackedScene" uid="uid://b5t3s2oto8ffq" path="res://popup_creditos.tscn" id="17"]
+[ext_resource type="PackedScene" uid="uid://bjclwcpg3mwg" path="res://popupmivideo.tscn" id="18"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fnxje"]
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yirvd"]
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_skmj5"]
+bg_color = Color(0.9607843, 0.7254902, 0.2509804, 1)
+border_color = Color(0.9607843, 0.7254902, 0.2509804, 1)
+shadow_color = Color(0.9607843, 0.7254902, 0.2509804, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_60cv6"]
+bg_color = Color(1, 0.36862746, 0.8627451, 1)
+
+[node name="InicioSesion" type="Control" unique_id=2042127583]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=233410490]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -320.0
+offset_right = 240.0
+offset_bottom = 105.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.94, 0.94)
+texture = ExtResource("1")
+
+[node name="TextureRect3" type="TextureRect" parent="." unique_id=1699859597]
+layout_mode = 0
+offset_left = 6.999996
+offset_top = 512.99994
+offset_right = 2055.0
+offset_bottom = 1025.0
+scale = Vector2(0.35, 0.35)
+texture = ExtResource("2")
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=1693022026]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 32.0
+offset_top = 85.0
+offset_right = -38.0
+offset_bottom = -1272.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3")
+expand_mode = 1
+
+[node name="Contraseña" type="LineEdit" parent="." unique_id=2039306631]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -302.0
+offset_top = 40.0
+offset_right = 298.0
+offset_bottom = 130.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_placeholder_color = Color(0, 0, 0, 1)
+theme_override_colors/selection_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_fnxje")
+placeholder_text = "Pin Twinkle Series"
+alignment = 1
+secret = true
+
+[node name="Entrenador" type="LineEdit" parent="." unique_id=1904571335]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 57.0
+offset_top = 717.0
+offset_right = -63.0
+offset_bottom = -793.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_placeholder_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_yirvd")
+placeholder_text = "Entrenador"
+alignment = 1
+
+[node name="Registro" type="Button" parent="." unique_id=1534211103]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -77.59497
+offset_right = 368.0
+offset_bottom = 2.4050293
+grow_vertical = 0
+pivot_offset = Vector2(0, 55)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_disabled_color = Color(0.9607843, 0.7254902, 0.2509804, 1)
+theme_override_colors/font_outline_color = Color(0.9607843, 0.7254902, 0.2509804, 1)
+theme_override_fonts/font = ExtResource("4")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_skmj5")
+text = "Begin Your Legacy"
+script = ExtResource("5")
+
+[node name="Confirmar" type="Button" parent="." unique_id=1929335397]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -278.0
+offset_top = -80.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("4")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_60cv6")
+text = "Gate to Glory"
+script = ExtResource("6")
+
+[node name="Flechita" type="Sprite2D" parent="." unique_id=1903154000]
+position = Vector2(127, 1453)
+scale = Vector2(0.24148938, 0.24972181)
+texture = ExtResource("7")
+
+[node name="Label" type="Label" parent="." unique_id=2130382138]
+layout_mode = 0
+offset_left = 187.0
+offset_top = 1355.0
+offset_right = 716.0
+offset_bottom = 1460.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4")
+theme_override_font_sizes/font_size = 35
+text = "Si no estas registrado unete, 
+!Empieza tu legado ya¡"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=1122140560]
+layout_mode = 0
+offset_left = 123.0
+offset_top = 11.0
+offset_right = 413.0
+offset_bottom = 49.0
+theme_override_fonts/font = ExtResource("4")
+theme_override_font_sizes/font_size = 30
+text = "<--- Video Especial"
+
+[node name="Label2" type="Label" parent="Label2" unique_id=1455496887]
+layout_mode = 0
+offset_left = 221.0
+offset_top = 65.0
+offset_right = 413.0
+offset_bottom = 103.0
+theme_override_fonts/font = ExtResource("4")
+theme_override_font_sizes/font_size = 30
+text = "Creditos --->"
+
+[node name="creditos" type="TextureButton" parent="." unique_id=162630834]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 181.0
+offset_top = 2.0
+offset_right = 629.0
+offset_bottom = 370.0
+grow_horizontal = 2
+scale = Vector2(0.4, 0.4)
+texture_normal = ExtResource("8")
+script = ExtResource("9")
+
+[node name="Video" type="TextureButton" parent="creditos" unique_id=467599519]
+layout_mode = 0
+offset_left = -1352.5
+offset_top = -4.999939
+offset_right = -616.5
+offset_bottom = 731.00006
+scale = Vector2(0.4, 0.4)
+texture_normal = ExtResource("10")
+script = ExtResource("11")
+
+[node name="Label3" type="Label" parent="." unique_id=2069843498]
+layout_mode = 0
+offset_left = 182.00003
+offset_top = 1323.9999
+offset_right = 714.0
+offset_bottom = 1366.9999
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4")
+theme_override_font_sizes/font_size = 35
+text = "Necesitas internet para jugar"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PopupErrorDatos" parent="." unique_id=191091922 instance=ExtResource("12")]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -340.0
+offset_top = -340.0
+offset_right = 340.0
+offset_bottom = 340.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PopupInicio sesion" parent="." unique_id=1094354946 instance=ExtResource("13")]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -340.0
+offset_top = -340.0
+offset_right = 340.0
+offset_bottom = 340.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PopupUsuarioInexistente" parent="." unique_id=1351365430 instance=ExtResource("14")]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -340.0
+offset_top = -340.0
+offset_right = 340.0
+offset_bottom = 340.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PopupDatosFaltantes" parent="." unique_id=954246757 instance=ExtResource("15")]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -340.0
+offset_top = -340.0
+offset_right = 340.0
+offset_bottom = 340.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PopupUsuarioActivo" parent="." unique_id=209774878 instance=ExtResource("16")]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -340.0
+offset_top = -340.0
+offset_right = 340.0
+offset_bottom = 340.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PopupCreditos" parent="." unique_id=115269600 instance=ExtResource("17")]
+visible = false
+layout_mode = 1
+
+[node name="Popupmivideo" parent="." unique_id=201013966 instance=ExtResource("18")]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -340.0
+offset_top = -322.0
+offset_right = 340.0
+offset_bottom = 322.0
+grow_horizontal = 2
+grow_vertical = 2

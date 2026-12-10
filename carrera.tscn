@@ -1,0 +1,357 @@
+[gd_scene format=3 uid="uid://bn8ifcj50q4f2"]
+
+[ext_resource type="Script" uid="uid://dw5813dk5a7s2" path="res://carrera.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bbycxvhed2x4f" path="res://Assets/Fondos/Stage Backgrounds/2313020_320.jpg" id="2"]
+[ext_resource type="Texture2D" uid="uid://dx2k80ulumco5" path="res://Assets/Fondos/Stage Backgrounds/st01_noon_f_01.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://b7m3d2y2y8i36" path="res://Assets/Fondos/Stage Backgrounds/st01_noon_m_03.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://dawe51lqn0qte" path="res://Assets/Fondos/Stage Backgrounds/st01_noon_c_01.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://v6rvcqhwankl" path="res://Assets/Fondos/Stage Backgrounds/st02_night_f_03.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://ch2pam42fv3g3" path="res://Assets/Fondos/Stage Backgrounds/st01_night_m_01.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://dlqtnbmhty58n" path="res://Assets/Fondos/Stage Backgrounds/st01_night_c_01.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://dbi1gwhqfeaac" path="res://Assets/Fondos/Stage Backgrounds/st03_evening_f_02.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://bky7gw5snokw6" path="res://Assets/Fondos/Stage Backgrounds/st01_evening_m_01.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://lutujrkmj0vv" path="res://Assets/Fondos/Stage Backgrounds/st01_evening_c_03.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://b123gpvvldn3x" path="res://Assets/Fondos/Stage Backgrounds/meta.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://cudirbhjjuln0" path="res://Assets/Fondos/Stage Backgrounds/st00_start_line.png" id="13"]
+[ext_resource type="FontFile" uid="uid://cd3xpffdp1net" path="res://Assets/Font/Montserrat-Bold.ttf" id="14"]
+[ext_resource type="PackedScene" uid="uid://u0jq2o53x22v" path="res://rival_1.tscn" id="15"]
+[ext_resource type="PackedScene" uid="uid://fsejlcaakjoh" path="res://rival_2.tscn" id="16"]
+[ext_resource type="PackedScene" uid="uid://cvbbf5hxoclwg" path="res://jugador.tscn" id="17"]
+[ext_resource type="Texture2D" uid="uid://ckjliktd44b2g" path="res://Assets/Menu/Pausa.png" id="18"]
+[ext_resource type="PackedScene" uid="uid://d3enb0awbyvns" path="res://popup_pausa.tscn" id="19"]
+[ext_resource type="Texture2D" uid="uid://cx332njed5rsw" path="res://Assets/PantallaCarreras/1.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://t33aj0u5a7xf" path="res://Assets/PantallaCarreras/2.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://bva5q0h8xpqe1" path="res://Assets/PantallaCarreras/3.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://dh2vtpdpgnyjx" path="res://Assets/PantallaCarreras/Go.png" id="23"]
+[ext_resource type="PackedScene" uid="uid://b71rbos0ky87r" path="res://popup_victoria.tscn" id="24"]
+[ext_resource type="PackedScene" uid="uid://bkujpl28puf61" path="res://popup_derrota.tscn" id="25"]
+[ext_resource type="PackedScene" uid="uid://cfxmyfe56ykfj" path="res://popup_empate.tscn" id="26"]
+[ext_resource type="Texture2D" uid="uid://cgmfyn8gu1vl8" path="res://Assets/Menu/BotonCorrer.png" id="27"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3ka7e"]
+size = Vector2(331.5, 29)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kd8e6"]
+atlas = ExtResource("20")
+region = Rect2(0, 0, 130, 155)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ogqj8"]
+atlas = ExtResource("21")
+region = Rect2(0, 0, 148, 163)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0bsst"]
+atlas = ExtResource("22")
+region = Rect2(0, 0, 138, 170)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_khal6"]
+atlas = ExtResource("23")
+region = Rect2(0, 0, 256, 152)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_r83od"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kd8e6")
+}],
+"loop": true,
+"name": &"1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ogqj8")
+}],
+"loop": true,
+"name": &"2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0bsst")
+}],
+"loop": true,
+"name": &"3",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_khal6")
+}],
+"loop": true,
+"name": &"Go",
+"speed": 5.0
+}]
+
+[node name="Carrera" type="Node2D" unique_id=2064444163]
+script = ExtResource("1")
+
+[node name="Cesped" type="TextureRect" parent="." unique_id=2080769973]
+offset_left = 203.00003
+offset_top = 1601.0
+offset_right = 1271.1335
+offset_bottom = 1853.9791
+rotation = -1.5707964
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("2")
+
+[node name="Cesped2" type="TextureRect" parent="." unique_id=879806838]
+offset_left = 1746.7957
+offset_top = 1.0000343
+offset_right = 2814.9292
+offset_bottom = 813.3796
+rotation = 1.5707964
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("2")
+
+[node name="Facil" type="TextureRect" parent="." unique_id=1262846049]
+visible = false
+offset_left = -138.99998
+offset_top = 1600.0
+offset_right = 373.0
+offset_bottom = 1728.0
+rotation = -1.5707964
+scale = Vector2(3.13, 3.13)
+texture = ExtResource("3")
+
+[node name="GradasF" type="TextureRect" parent="." unique_id=193202157]
+visible = false
+offset_left = -138.99998
+offset_top = 1601.0
+offset_right = 885.0
+offset_bottom = 1729.0
+rotation = -1.5707964
+scale = Vector2(3.13, 3.13)
+texture = ExtResource("4")
+
+[node name="BardaF" type="TextureRect" parent="." unique_id=4040418]
+visible = false
+offset_left = -138.99998
+offset_top = 1600.0
+offset_right = 885.0
+offset_bottom = 1728.0
+rotation = -1.5707964
+scale = Vector2(3.13, 3.13)
+texture = ExtResource("5")
+
+[node name="Dificil" type="TextureRect" parent="." unique_id=1892024605]
+offset_left = -137.99998
+offset_top = 1600.0
+offset_right = 374.0
+offset_bottom = 1728.0
+rotation = -1.5707964
+scale = Vector2(3.13, 3.13)
+texture = ExtResource("6")
+
+[node name="GradasD" type="TextureRect" parent="." unique_id=1681022882]
+offset_left = -137.99998
+offset_top = 1601.0
+offset_right = 886.0
+offset_bottom = 1729.0
+rotation = -1.5707964
+scale = Vector2(3.13, 3.13)
+texture = ExtResource("7")
+
+[node name="BardaD" type="TextureRect" parent="." unique_id=140666629]
+offset_left = -137.99998
+offset_top = 1600.0
+offset_right = 886.0
+offset_bottom = 1728.0
+rotation = -1.5707964
+scale = Vector2(3.13, 3.13)
+texture = ExtResource("8")
+
+[node name="Normal" type="TextureRect" parent="." unique_id=690017889]
+visible = false
+offset_left = -137.99997
+offset_top = 1600.0
+offset_right = 374.00003
+offset_bottom = 1728.0
+rotation = -1.5707964
+scale = Vector2(3.13, 3.13)
+texture = ExtResource("9")
+
+[node name="GradasN" type="TextureRect" parent="." unique_id=1358927297]
+visible = false
+offset_left = -137.99997
+offset_top = 1601.0
+offset_right = 886.0
+offset_bottom = 1729.0
+rotation = -1.5707964
+scale = Vector2(3.13, 3.13)
+texture = ExtResource("10")
+
+[node name="BardaN" type="TextureRect" parent="." unique_id=715399093]
+visible = false
+offset_left = -139.99997
+offset_top = 1600.0
+offset_right = 884.0
+offset_bottom = 1728.0
+rotation = -1.5707964
+scale = Vector2(3.13, 3.13)
+texture = ExtResource("11")
+
+[node name="Meta" type="TextureRect" parent="." unique_id=1988479780]
+offset_left = 204.0
+offset_top = 38.0
+offset_right = 1260.6666
+offset_bottom = 394.0
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("12")
+
+[node name="Inicio" type="TextureRect" parent="." unique_id=348486888]
+offset_left = 215.00002
+offset_top = 1455.0605
+offset_right = 228.06056
+offset_bottom = 1549.0605
+rotation = -1.5707964
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("13")
+
+[node name="Inicio2" type="TextureRect" parent="." unique_id=253153268]
+offset_left = 311.0
+offset_top = 1455.0607
+offset_right = 324.06055
+offset_bottom = 1549.0607
+rotation = -1.5707964
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("13")
+
+[node name="Inicio3" type="TextureRect" parent="." unique_id=2063798469]
+offset_left = 419.00003
+offset_top = 1455.0605
+offset_right = 432.06058
+offset_bottom = 1549.0605
+rotation = -1.5707964
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("13")
+
+[node name="Label" type="Label" parent="." unique_id=876661014]
+offset_left = 397.0
+offset_top = 1411.0
+offset_right = 503.0
+offset_bottom = 1443.0
+theme_override_fonts/font = ExtResource("14")
+theme_override_font_sizes/font_size = 25
+text = "Tu Uma"
+horizontal_alignment = 1
+
+[node name="Rival1" parent="." unique_id=1494227008 instance=ExtResource("15")]
+position = Vector2(105, 1623)
+rotation = -1.5707964
+scale = Vector2(3, 3)
+
+[node name="Rival2" parent="." unique_id=1986832875 instance=ExtResource("16")]
+position = Vector2(208.00002, 1623)
+rotation = -1.5707964
+scale = Vector2(3, 3)
+
+[node name="Jugador" parent="." unique_id=1135015144 instance=ExtResource("17")]
+position = Vector2(331, 1623)
+rotation = -1.5707964
+scale = Vector2(3, 3)
+
+[node name="Pausa" type="TextureButton" parent="." unique_id=1526461358]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 3.999985
+offset_top = 828.00006
+offset_right = 154.99998
+offset_bottom = 978.00006
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -1.5707964
+scale = Vector2(0.6, 0.6)
+texture_normal = ExtResource("18")
+
+[node name="PopupPausa" parent="." unique_id=1094354946 instance=ExtResource("19")]
+visible = false
+offset_left = 21.0
+offset_top = 1082.0
+offset_right = 701.0
+offset_bottom = 1760.0581
+
+[node name="MitadCarrera" type="Area2D" parent="." unique_id=1541707442]
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MitadCarrera" unique_id=455525913]
+position = Vector2(375.5, 746.5)
+shape = SubResource("RectangleShape2D_3ka7e")
+
+[node name="Finalcarrera" type="Area2D" parent="." unique_id=2107908393]
+position = Vector2(0, -1)
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Finalcarrera" unique_id=438285497]
+position = Vector2(358.25, 81.5)
+shape = SubResource("RectangleShape2D_3ka7e")
+
+[node name="Contador" type="AnimatedSprite2D" parent="." unique_id=1873707631]
+visible = false
+position = Vector2(295, 786)
+rotation = -1.5707964
+sprite_frames = SubResource("SpriteFrames_r83od")
+animation = &"Go"
+
+[node name="Contador2" type="Label" parent="." unique_id=1109691957]
+offset_left = 227.0
+offset_top = 1081.0
+offset_right = 856.0
+offset_bottom = 1184.0
+rotation = -1.5707964
+theme_override_fonts/font = ExtResource("14")
+theme_override_font_sizes/font_size = 40
+text = "Presiona un boton 
+para poder empezar la carrera"
+horizontal_alignment = 1
+
+[node name="PopupVictoria" parent="." unique_id=1640205672 instance=ExtResource("24")]
+visible = false
+offset_left = 23.0
+offset_top = 1087.0
+offset_right = 703.0
+offset_bottom = 1765.0581
+
+[node name="PopupDerrota" parent="." unique_id=2005308036 instance=ExtResource("25")]
+visible = false
+offset_left = 28.0
+offset_top = 1085.0
+offset_right = 708.0
+offset_bottom = 1763.0581
+
+[node name="PopupEmpate" parent="." unique_id=954246757 instance=ExtResource("26")]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 21.0
+offset_top = 1084.0
+offset_right = 701.0
+offset_bottom = 1764.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -1.5707964
+
+[node name="Botonesmovimiento" type="CanvasLayer" parent="." unique_id=97160211]
+
+[node name="PasoI" type="TouchScreenButton" parent="Botonesmovimiento" unique_id=1676794988]
+position = Vector2(525, 1602.0001)
+rotation = -1.5707964
+scale = Vector2(0.2, 0.2)
+texture_normal = ExtResource("27")
+
+[node name="PasoI2" type="TouchScreenButton" parent="Botonesmovimiento" unique_id=1273469804]
+position = Vector2(525, 195)
+rotation = -1.5707964
+scale = Vector2(0.2, 0.2)
+texture_normal = ExtResource("27")
+
+[connection signal="pressed" from="Pausa" to="." method="_on_pausa_pressed"]
+[connection signal="pressed" from="Botonesmovimiento/PasoI" to="." method="_on_paso_i_pressed"]
+[connection signal="pressed" from="Botonesmovimiento/PasoI" to="Jugador" method="_on_paso_i_pressed"]
+[connection signal="pressed" from="Botonesmovimiento/PasoI2" to="." method="_on_paso_i_2_pressed"]
+[connection signal="pressed" from="Botonesmovimiento/PasoI2" to="Jugador" method="_on_paso_i_2_pressed"]

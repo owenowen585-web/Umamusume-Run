@@ -1,0 +1,33 @@
+GDRE Tools v2.8.0-beta.2
+Windows 10.0.26300, NVIDIA GeForce RTX 2050, vulkan
+Opening file: C:/Users/DmOwen/Desktop/Uma.apk
+Loaded 1058 imported files
+Detected Engine Version: 4.6.1.stable
+Detected Bytecode Revision: 4.5.0-stable (ebc36a7)
+Verified 2120 files, 2 files skipped (MD5 hash entry was empty)
+Extracted 2122 files, no errors detected!
+Saved project config.
+
+
+********************************EXPORT REPORT********************************
+
+Totals:                                 
+Decompiled scripts:                     67
+Scripts not decompiled:                 0
+Imported resources for export session:  1058
+Successfully converted:                 1058
+Lossy:                                  7
+Rewrote metadata:                       897
+Non-importable conversions:             0
+Not converted:                          0
+Failed conversions:                     0
+-------------
+
+
+
+------------------------------------------------------------------------------------
+
+Use Godot editor version 4.6.1.stable to edit the project.
+
+*******************************************************************************
+

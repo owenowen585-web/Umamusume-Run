@@ -1,0 +1,133 @@
+[gd_scene format=3 uid="uid://boutnu7b6mfs2"]
+
+[ext_resource type="Script" uid="uid://ckyor6qvheemn" path="res://carreras_normales.gd" id="1"]
+[ext_resource type="FontFile" uid="uid://cd3xpffdp1net" path="res://Assets/Font/Montserrat-Bold.ttf" id="2"]
+[ext_resource type="Texture2D" uid="uid://b8bfhx7dwh1fd" path="res://Assets/PantallaCarreras/CarreraN1.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://sau57tbq5d30" path="res://Assets/PantallaCarreras/CarreraN2.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://c0yo4s8w0m8l1" path="res://Assets/PantallaCarreras/CarreraN3.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://prgxqbfu2utf" path="res://Assets/PantallaCarreras/CarreraN4.png" id="6"]
+[ext_resource type="PackedScene" uid="uid://dpdd3th6541mf" path="res://umascarreras.tscn" id="7"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sksgc"]
+bg_color = Color(0, 0, 0, 0.7058824)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_o0u17"]
+bg_color = Color(0.90588236, 0.29803923, 0.23529412, 1)
+
+[node name="CarrerasNormales" type="Panel" unique_id=1094354946]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -340.0
+offset_top = -494.25
+offset_right = 340.0
+offset_bottom = 494.25
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_sksgc")
+script = ExtResource("1")
+
+[node name="MenuSeleccion" type="Control" parent="." unique_id=1232214203]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="MenuSeleccion" unique_id=1510700331]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 13.5
+offset_top = 17.0
+offset_right = 626.5
+offset_bottom = 79.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 50
+text = "Elije Una Carrera"
+horizontal_alignment = 1
+
+[node name="Cancelar" type="Button" parent="MenuSeleccion" unique_id=914576980]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 220.0
+offset_top = 874.25
+offset_right = 420.0
+offset_bottom = 944.25
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_o0u17")
+text = "Regresar"
+
+[node name="Label2" type="Label" parent="MenuSeleccion" unique_id=1592253092]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -18.0
+offset_top = 649.0
+offset_right = 659.0
+offset_bottom = 876.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 35
+text = "*Ojo* 
+-Entre mas dificil la carrera mejores 
+son las recompensas
+-Entre mas dificil la carrera el nivel 
+recomendado aumentara"
+horizontal_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MenuSeleccion" unique_id=114416196]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 92.0
+offset_right = 1294.0
+offset_bottom = 1140.0
+scale = Vector2(0.52, 0.52)
+theme_override_constants/separation = 20
+
+[node name="CarreraN1" type="TextureButton" parent="MenuSeleccion/VBoxContainer" unique_id=1999462875]
+layout_mode = 2
+texture_normal = ExtResource("3")
+
+[node name="CarreraN2" type="TextureButton" parent="MenuSeleccion/VBoxContainer" unique_id=1157384544]
+layout_mode = 2
+texture_normal = ExtResource("4")
+
+[node name="CarreraN3" type="TextureButton" parent="MenuSeleccion/VBoxContainer" unique_id=494379735]
+layout_mode = 2
+texture_normal = ExtResource("5")
+
+[node name="CarreraN4" type="TextureButton" parent="MenuSeleccion/VBoxContainer" unique_id=1830878604]
+layout_mode = 2
+texture_normal = ExtResource("6")
+
+[node name="UmasCarreras" parent="." unique_id=965822553 instance=ExtResource("7")]
+visible = false
+layout_mode = 0
+anchors_preset = 0
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 0.0
+offset_top = -290.0
+offset_right = 680.0
+offset_bottom = 1098.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[connection signal="pressed" from="MenuSeleccion/Cancelar" to="." method="_on_cancelar_pressed"]
+[connection signal="pressed" from="MenuSeleccion/VBoxContainer/CarreraN1" to="." method="_on_carrera_n_1_pressed"]
+[connection signal="pressed" from="MenuSeleccion/VBoxContainer/CarreraN2" to="." method="_on_carrera_n_2_pressed"]
+[connection signal="pressed" from="MenuSeleccion/VBoxContainer/CarreraN3" to="." method="_on_carrera_n_3_pressed"]
+[connection signal="pressed" from="MenuSeleccion/VBoxContainer/CarreraN4" to="." method="_on_carrera_n_4_pressed"]

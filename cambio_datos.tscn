@@ -1,0 +1,168 @@
+[gd_scene format=3 uid="uid://dcjrihuuyhhyq"]
+
+[ext_resource type="Script" uid="uid://nvwndww30dua" path="res://cambio_datos.gd" id="1"]
+[ext_resource type="FontFile" uid="uid://cd3xpffdp1net" path="res://Assets/Font/Montserrat-Bold.ttf" id="2"]
+[ext_resource type="PackedScene" uid="uid://ccf0rmo84dh1k" path="res://popup_usuarioexistente.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://08v1wdf7x7vp" path="res://popupconfir.tscn" id="4"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xwklb"]
+bg_color = Color(0, 0, 0, 0.6666667)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lujgq"]
+bg_color = Color(0.90588236, 0.29803923, 0.23529412, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qlyhu"]
+bg_color = Color(0.29803923, 0.6862745, 0.3137255, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rsynr"]
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gafp7"]
+bg_color = Color(1, 1, 1, 1)
+
+[node name="CambioDatos" type="Panel" unique_id=954246757]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -340.0
+offset_top = -288.0
+offset_right = 340.0
+offset_bottom = 288.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_xwklb")
+script = ExtResource("1")
+
+[node name="Label" type="Label" parent="." unique_id=797381260]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -339.0
+offset_top = 17.0
+offset_right = 341.0
+offset_bottom = 73.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 40
+text = "¿Quieres cambiar tus datos?"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=752483283]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -340.0
+offset_top = 78.0
+offset_right = 340.0
+offset_bottom = 180.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 25
+text = "-Para cambiar tu nombre, contraseña o foto de 
+perfil solo ingresa los nuevos datos en su 
+respectivo campo
+-Si solo quieres cambiar un dato deja el otro vacio"
+horizontal_alignment = 1
+
+[node name="Cancelar" type="Button" parent="." unique_id=1127246021]
+layout_mode = 0
+offset_left = 95.0
+offset_top = 491.0
+offset_right = 295.0
+offset_bottom = 561.0
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_lujgq")
+text = "Atras"
+
+[node name="Confirmar" type="Button" parent="." unique_id=779573283]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -270.0
+offset_top = -90.0
+offset_right = -70.0
+offset_bottom = -20.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_qlyhu")
+text = "Listo"
+
+[node name="Nombre" type="LineEdit" parent="." unique_id=1297479889]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 238.0
+offset_right = 665.0
+offset_bottom = 303.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_uneditable_color = Color(0, 0, 0, 1)
+theme_override_colors/font_selected_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_colors/font_placeholder_color = Color(0, 0, 0, 1)
+theme_override_colors/caret_color = Color(0, 0, 0, 1)
+theme_override_colors/selection_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_rsynr")
+placeholder_text = "Nombre"
+alignment = 1
+
+[node name="Contraseña" type="LineEdit" parent="." unique_id=21895457]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 319.0
+offset_right = 665.0
+offset_bottom = 384.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_placeholder_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_gafp7")
+placeholder_text = "Contraseña"
+alignment = 1
+
+[node name="Url" type="LineEdit" parent="." unique_id=202847830]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 401.0
+offset_right = 665.0
+offset_bottom = 466.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_placeholder_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_gafp7")
+placeholder_text = "Foto url"
+alignment = 1
+
+[node name="PopupUsuarioexistente" parent="." unique_id=919233084 instance=ExtResource("3")]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -340.0
+offset_top = -340.0
+offset_right = 340.0
+offset_bottom = 340.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Popupconfir" parent="." unique_id=1357239072 instance=ExtResource("4")]
+visible = false
+layout_mode = 1
+
+[connection signal="pressed" from="Cancelar" to="." method="_on_cancelar_pressed"]
+[connection signal="pressed" from="Confirmar" to="." method="_on_confirmar_pressed"]
