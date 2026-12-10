@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://cfht0ix5w5qg2"]
+
+[ext_resource type="Texture2D" uid="uid://dxx0j8hoyfhfq" path="res://Assets/Gifs/Oguriv2.png" id="1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tjijs"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 498, 498)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4t76n"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tjijs")
+}],
+"loop": true,
+"name": &"Ogurivictoria2",
+"speed": 5.0
+}]
+
+[node name="Ogurivictoria2" type="AnimatedSprite2D" unique_id=217504759]
+process_mode = 3
+position = Vector2(336.5777, 375.23853)
+scale = Vector2(0.85682225, 0.8568223)
+sprite_frames = SubResource("SpriteFrames_4t76n")
+animation = &"Ogurivictoria2"
+frame_progress = 0.15430073

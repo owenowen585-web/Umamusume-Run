@@ -1,0 +1,102 @@
+[gd_scene format=3 uid="uid://bbiw151uum3cc"]
+
+[ext_resource type="Texture2D" uid="uid://boouclnivart6" path="res://Assets/Gifs/Grassv2.png" id="1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yqwf6"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 466, 498)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rifwg"]
+atlas = ExtResource("1")
+region = Rect2(466, 0, 466, 498)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kap8b"]
+atlas = ExtResource("1")
+region = Rect2(932, 0, 466, 498)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2vip6"]
+atlas = ExtResource("1")
+region = Rect2(1398, 0, 466, 498)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_54w51"]
+atlas = ExtResource("1")
+region = Rect2(1864, 0, 466, 498)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ormcw"]
+atlas = ExtResource("1")
+region = Rect2(2330, 0, 466, 498)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_17h2j"]
+atlas = ExtResource("1")
+region = Rect2(2796, 0, 466, 498)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_en44s"]
+atlas = ExtResource("1")
+region = Rect2(3262, 0, 466, 498)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0vcuv"]
+atlas = ExtResource("1")
+region = Rect2(3728, 0, 466, 498)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0clfx"]
+atlas = ExtResource("1")
+region = Rect2(4194, 0, 466, 498)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yn77a"]
+atlas = ExtResource("1")
+region = Rect2(0, 498, 466, 498)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kslnt"]
+atlas = ExtResource("1")
+region = Rect2(466, 498, 466, 498)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ymw74"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yqwf6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rifwg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kap8b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2vip6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_54w51")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ormcw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_17h2j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_en44s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0vcuv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0clfx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yn77a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kslnt")
+}],
+"loop": true,
+"name": &"Grassvictoria2",
+"speed": 15.0
+}]
+
+[node name="Grassvictoria2" type="AnimatedSprite2D" unique_id=2144126964]
+position = Vector2(342.23883, 377.4153)
+scale = Vector2(0.8497374, 0.84973747)
+sprite_frames = SubResource("SpriteFrames_ymw74")
+animation = &"Grassvictoria2"
+frame_progress = 0.27033532

@@ -1,0 +1,291 @@
+[gd_scene format=3 uid="uid://bunr7urmvgw1b"]
+
+[ext_resource type="Texture2D" uid="uid://bo1ognt6w4a1a" path="res://Assets/Personajes/Kitasan Black/kibl102_00.png.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://bscv13b01yn3" path="res://Assets/Personajes/Kitasan Black/kibl102_01.png.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://c3jpht1e0iclg" path="res://Assets/Personajes/Kitasan Black/kibl102_02.png.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://dxm4mg5asyd4n" path="res://Assets/Personajes/Kitasan Black/kibl102_03.png.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://djd1rdgl8f1xf" path="res://Assets/Personajes/Kitasan Black/kibl102_04.png.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://c6xn5643y140a" path="res://Assets/Personajes/Kitasan Black/kibl102_05.png.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://c7wcweqbf5ot7" path="res://Assets/Personajes/Kitasan Black/kibl001A_00.png.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://dgnnf03y5tyt7" path="res://Assets/Personajes/Kitasan Black/kibl001A_01.png.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://b8n6b2d5cymmd" path="res://Assets/Personajes/Kitasan Black/kibl001A_02.png.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://b24jdm44a40wg" path="res://Assets/Personajes/Kitasan Black/kibl100_00.png.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://cdy7bhuptspvf" path="res://Assets/Personajes/Kitasan Black/kibl100_01.png.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://0qu68rxqmrs5" path="res://Assets/Personajes/Kitasan Black/kibl100_02.png.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://dcu8fr01bko5" path="res://Assets/Personajes/Kitasan Black/kibl100_03.png.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://c8moyek7vygex" path="res://Assets/Personajes/Kitasan Black/kibl101_00.png.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://bjf0spweq5ft2" path="res://Assets/Personajes/Kitasan Black/kibl101_01.png.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://df6khb5km76kd" path="res://Assets/Personajes/Kitasan Black/kibl101_02.png.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://bp1ce4h0tcy7q" path="res://Assets/Personajes/Kitasan Black/kibl101_03.png.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://fxm3813q11eh" path="res://Assets/Personajes/Kitasan Black/kibl101_04.png.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://dlndeqo8n30sf" path="res://Assets/Personajes/Kitasan Black/kibl101_05.png.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://b48xf4v42nfo8" path="res://Assets/Personajes/Kitasan Black/kibl110_00.png.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://dda014mnsyjn3" path="res://Assets/Personajes/Kitasan Black/kibl110_01.png.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://05x2a3y6157m" path="res://Assets/Personajes/Kitasan Black/kibl111_00.png.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://cqs56vjsja16u" path="res://Assets/Personajes/Kitasan Black/kibl111_01.png.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://bwfpdaeatknch" path="res://Assets/Personajes/Kitasan Black/kibl111_02.png.png" id="24"]
+[ext_resource type="Texture2D" uid="uid://b4fv8yh40svxa" path="res://Assets/Personajes/Kitasan Black/kibl111_04.png.png" id="25"]
+[ext_resource type="Texture2D" uid="uid://besyisq8etyob" path="res://Assets/Personajes/Kitasan Black/kibl111_05.png.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://cdss4hwas4tb8" path="res://Assets/Personajes/Kitasan Black/kibl111_06.png.png" id="27"]
+[ext_resource type="Texture2D" uid="uid://cpy2t3cckxxrq" path="res://Assets/Personajes/Kitasan Black/kibl102_00l.png.png" id="28"]
+[ext_resource type="Texture2D" uid="uid://cvenokethato3" path="res://Assets/Personajes/Kitasan Black/kibl102_01l.png.png" id="29"]
+[ext_resource type="Texture2D" uid="uid://c7i4i4rq3ki44" path="res://Assets/Personajes/Kitasan Black/kibl102_02l.png.png" id="30"]
+[ext_resource type="Texture2D" uid="uid://b6n27j7mydeod" path="res://Assets/Personajes/Kitasan Black/kibl102_03l.png.png" id="31"]
+[ext_resource type="Texture2D" uid="uid://bh4dfdamimard" path="res://Assets/Personajes/Kitasan Black/kibl102_04l.png.png" id="32"]
+[ext_resource type="Texture2D" uid="uid://b5r2tuvow26ku" path="res://Assets/Personajes/Kitasan Black/kibl102_05l.png.png" id="33"]
+[ext_resource type="Texture2D" uid="uid://81gr4l7wam5v" path="res://Assets/Personajes/Kitasan Black/kibl001A_00l.png.png" id="34"]
+[ext_resource type="Texture2D" uid="uid://c2n6xpwas75wn" path="res://Assets/Personajes/Kitasan Black/kibl001A_01l.png.png" id="35"]
+[ext_resource type="Texture2D" uid="uid://ci04byq0ve85d" path="res://Assets/Personajes/Kitasan Black/kibl001A_02l.png.png" id="36"]
+[ext_resource type="Texture2D" uid="uid://bjj6x3l2hf4kt" path="res://Assets/Personajes/Kitasan Black/kibl101_00l.png.png" id="37"]
+[ext_resource type="Texture2D" uid="uid://5smelo1heawi" path="res://Assets/Personajes/Kitasan Black/kibl101_01l.png.png" id="38"]
+[ext_resource type="Texture2D" uid="uid://cyn4tm7co1e81" path="res://Assets/Personajes/Kitasan Black/kibl101_02l.png.png" id="39"]
+[ext_resource type="Texture2D" uid="uid://l5uv2huwecyj" path="res://Assets/Personajes/Kitasan Black/kibl101_03l.png.png" id="40"]
+[ext_resource type="Texture2D" uid="uid://db84rnvhg8jm0" path="res://Assets/Personajes/Kitasan Black/kibl101_04l.png.png" id="41"]
+[ext_resource type="Texture2D" uid="uid://crcucgfy2mwsh" path="res://Assets/Personajes/Kitasan Black/kibl101_05l.png.png" id="42"]
+[ext_resource type="Texture2D" uid="uid://cjhkm2qxol1rl" path="res://Assets/Personajes/Kitasan Black/kibl110_00l.png.png" id="43"]
+[ext_resource type="Texture2D" uid="uid://e2fivrbxlngo" path="res://Assets/Personajes/Kitasan Black/kibl110_01l.png.png" id="44"]
+[ext_resource type="Texture2D" uid="uid://bo51bkvlfqvk0" path="res://Assets/Personajes/Kitasan Black/kibl111_00l.png.png" id="45"]
+[ext_resource type="Texture2D" uid="uid://mcal0misspuo" path="res://Assets/Personajes/Kitasan Black/kibl111_01l.png.png" id="46"]
+[ext_resource type="Texture2D" uid="uid://du2768iurm1m3" path="res://Assets/Personajes/Kitasan Black/kibl111_02l.png.png" id="47"]
+[ext_resource type="Texture2D" uid="uid://ihkwqje1of2c" path="res://Assets/Personajes/Kitasan Black/kibl111_03l.png.png" id="48"]
+[ext_resource type="Texture2D" uid="uid://cckjib8dogss7" path="res://Assets/Personajes/Kitasan Black/kibl111_04l.png.png" id="49"]
+[ext_resource type="Texture2D" uid="uid://c7wgxl7gpu3bf" path="res://Assets/Personajes/Kitasan Black/kibl111_05l.png.png" id="50"]
+[ext_resource type="Texture2D" uid="uid://56llysnwbjun" path="res://Assets/Personajes/Kitasan Black/kibl111_06l.png.png" id="51"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2fw25"]
+atlas = ExtResource("22")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_v3etb"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6")
+}],
+"loop": true,
+"name": &"correr",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13")
+}],
+"loop": true,
+"name": &"default",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19")
+}],
+"loop": true,
+"name": &"inicioC",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22")
+}],
+"loop": true,
+"name": &"inicioD",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2fw25")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27")
+}],
+"loop": true,
+"name": &"maximo",
+"speed": 8.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6s1bp"]
+atlas = ExtResource("45")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_take7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("28")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33")
+}],
+"loop": true,
+"name": &"correr",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("34")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36")
+}],
+"loop": true,
+"name": &"default",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("37")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42")
+}],
+"loop": true,
+"name": &"inicioC",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("43")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45")
+}],
+"loop": true,
+"name": &"inicioD",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6s1bp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51")
+}],
+"loop": true,
+"name": &"maximo",
+"speed": 8.0
+}]
+
+[node name="KisatanBlack" type="CharacterBody2D" unique_id=1454333327]
+scale = Vector2(1.5, 1.5)
+
+[node name="movimiento" type="AnimatedSprite2D" parent="." unique_id=1329868936]
+position = Vector2(32, 32)
+sprite_frames = SubResource("SpriteFrames_v3etb")
+animation = &"correr"
+
+[node name="pelo" type="AnimatedSprite2D" parent="movimiento" unique_id=1725529092]
+sprite_frames = SubResource("SpriteFrames_take7")
+animation = &"correr"

@@ -1,0 +1,532 @@
+[gd_scene format=3 uid="uid://bkj8o2kpfij1n"]
+
+[ext_resource type="Texture2D" uid="uid://bmcoickneurgu" path="res://Assets/Personajes/Narita Brian/nabr102_00.png.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://darc3e0pgitrw" path="res://Assets/Personajes/Narita Brian/nabr102_01.png.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://bmp0oaeebckww" path="res://Assets/Personajes/Narita Brian/nabr102_02.png.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://dc3us2y5dncr2" path="res://Assets/Personajes/Narita Brian/nabr102_03.png.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://dxdh8vhapko2b" path="res://Assets/Personajes/Narita Brian/nabr102_04.png.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://df708meykykqx" path="res://Assets/Personajes/Narita Brian/nabr102_05.png.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://cmohnfct6adtr" path="res://Assets/Personajes/Narita Brian/nabr001A_00.png.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://8l1tfqrevj6g" path="res://Assets/Personajes/Narita Brian/nabr001A_01.png.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://dqwp8o5n5mfkd" path="res://Assets/Personajes/Narita Brian/nabr001A_02.png.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://ccw1pxuosgmvh" path="res://Assets/Personajes/Narita Brian/nabr100_00.png.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://d3goljtk84dr" path="res://Assets/Personajes/Narita Brian/nabr100_01.png.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://bw0ieicuaqfon" path="res://Assets/Personajes/Narita Brian/nabr100_02.png.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://bfjwfhi8n3xem" path="res://Assets/Personajes/Narita Brian/nabr100_03.png.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://bvmefcpkuy0ug" path="res://Assets/Personajes/Narita Brian/nabr101_00.png.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://bnn7hdyt5hy4i" path="res://Assets/Personajes/Narita Brian/nabr101_01.png.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://c1vxv6yu0b0hv" path="res://Assets/Personajes/Narita Brian/nabr101_02.png.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://xss1t4oc8hom" path="res://Assets/Personajes/Narita Brian/nabr101_03.png.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://dlmprvm5howmp" path="res://Assets/Personajes/Narita Brian/nabr101_04.png.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://xo0xaee7cp11" path="res://Assets/Personajes/Narita Brian/nabr101_05.png.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://b86ot2yo0c05b" path="res://Assets/Personajes/Narita Brian/nabr110_00.png.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://ek57h2vk71ke" path="res://Assets/Personajes/Narita Brian/nabr110_01.png.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://1mvmkr4a64fu" path="res://Assets/Personajes/Narita Brian/nabr111_00.png.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://f22wvwlak68r" path="res://Assets/Personajes/Narita Brian/nabr111_01.png.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://7q04dshglvxf" path="res://Assets/Personajes/Narita Brian/nabr111_02.png.png" id="24"]
+[ext_resource type="Texture2D" uid="uid://2stoa6tckhw1" path="res://Assets/Personajes/Narita Brian/nabr111_03.png.png" id="25"]
+[ext_resource type="Texture2D" uid="uid://blboior2d6hfx" path="res://Assets/Personajes/Narita Brian/nabr111_04.png.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://c4paaevnfyg00" path="res://Assets/Personajes/Narita Brian/nabr111_05.png.png" id="27"]
+[ext_resource type="Texture2D" uid="uid://4eh6ktn6ky8q" path="res://Assets/Personajes/Narita Brian/nabr111_06.png.png" id="28"]
+[ext_resource type="Texture2D" uid="uid://238jtpwepcu2" path="res://Assets/Personajes/Narita Brian/nabr102_00r.png.png" id="29"]
+[ext_resource type="Texture2D" uid="uid://b58f5p305cktw" path="res://Assets/Personajes/Narita Brian/nabr102_01r.png.png" id="30"]
+[ext_resource type="Texture2D" uid="uid://djh4ung03uqft" path="res://Assets/Personajes/Narita Brian/nabr102_02r.png.png" id="31"]
+[ext_resource type="Texture2D" uid="uid://dj31kne1f8il1" path="res://Assets/Personajes/Narita Brian/nabr102_03r.png.png" id="32"]
+[ext_resource type="Texture2D" uid="uid://8swc0t6f2gx5" path="res://Assets/Personajes/Narita Brian/nabr102_04r.png.png" id="33"]
+[ext_resource type="Texture2D" uid="uid://c16ntmupsc7vt" path="res://Assets/Personajes/Narita Brian/nabr102_05r.png.png" id="34"]
+[ext_resource type="Texture2D" uid="uid://b0kk35hd03rr0" path="res://Assets/Personajes/Narita Brian/nabr001A_00r.png.png" id="35"]
+[ext_resource type="Texture2D" uid="uid://dasdbmwfjk8sy" path="res://Assets/Personajes/Narita Brian/nabr001A_01r.png.png" id="36"]
+[ext_resource type="Texture2D" uid="uid://imsdedf7x4ms" path="res://Assets/Personajes/Narita Brian/nabr001A_02r.png.png" id="37"]
+[ext_resource type="Texture2D" uid="uid://d3ot5dv5s7akx" path="res://Assets/Personajes/Narita Brian/nabr100_00r.png.png" id="38"]
+[ext_resource type="Texture2D" uid="uid://cut120eu65otu" path="res://Assets/Personajes/Narita Brian/nabr100_01r.png.png" id="39"]
+[ext_resource type="Texture2D" uid="uid://bgrexhf1qs6ls" path="res://Assets/Personajes/Narita Brian/nabr100_02r.png.png" id="40"]
+[ext_resource type="Texture2D" uid="uid://con8mipo40xy4" path="res://Assets/Personajes/Narita Brian/nabr100_03r.png.png" id="41"]
+[ext_resource type="Texture2D" uid="uid://choha5b4o0fmu" path="res://Assets/Personajes/Narita Brian/nabr101_00r.png.png" id="42"]
+[ext_resource type="Texture2D" uid="uid://bwsmh3crioj33" path="res://Assets/Personajes/Narita Brian/nabr101_01r.png.png" id="43"]
+[ext_resource type="Texture2D" uid="uid://b8ehndknhccfh" path="res://Assets/Personajes/Narita Brian/nabr101_02r.png.png" id="44"]
+[ext_resource type="Texture2D" uid="uid://2rck4q0a35cs" path="res://Assets/Personajes/Narita Brian/nabr101_03r.png.png" id="45"]
+[ext_resource type="Texture2D" uid="uid://bydj3b7xg3wy6" path="res://Assets/Personajes/Narita Brian/nabr101_04r.png.png" id="46"]
+[ext_resource type="Texture2D" uid="uid://d2ut1vd7sw1w" path="res://Assets/Personajes/Narita Brian/nabr101_05r.png.png" id="47"]
+[ext_resource type="Texture2D" uid="uid://dx1n7tgmsdeti" path="res://Assets/Personajes/Narita Brian/nabr110_00r.png.png" id="48"]
+[ext_resource type="Texture2D" uid="uid://478o643uom4f" path="res://Assets/Personajes/Narita Brian/nabr110_01r.png.png" id="49"]
+[ext_resource type="Texture2D" uid="uid://c5cbm7ccnexj3" path="res://Assets/Personajes/Narita Brian/nabr111_00r.png.png" id="50"]
+[ext_resource type="Texture2D" uid="uid://ivc723pqf0qt" path="res://Assets/Personajes/Narita Brian/nabr111_01r.png.png" id="51"]
+[ext_resource type="Texture2D" uid="uid://gpwtrmymlt4b" path="res://Assets/Personajes/Narita Brian/nabr111_02r.png.png" id="52"]
+[ext_resource type="Texture2D" uid="uid://bd7t8yskg8cp4" path="res://Assets/Personajes/Narita Brian/nabr111_03r.png.png" id="53"]
+[ext_resource type="Texture2D" uid="uid://dqdx74istg3sj" path="res://Assets/Personajes/Narita Brian/nabr111_04r.png.png" id="54"]
+[ext_resource type="Texture2D" uid="uid://c32gu686qr7eb" path="res://Assets/Personajes/Narita Brian/nabr111_05r.png.png" id="55"]
+[ext_resource type="Texture2D" uid="uid://wl1t3cmuvict" path="res://Assets/Personajes/Narita Brian/nabr111_06r.png.png" id="56"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j8ofs"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5sdkl"]
+atlas = ExtResource("2")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sgb17"]
+atlas = ExtResource("3")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r2ufd"]
+atlas = ExtResource("4")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qyl4q"]
+atlas = ExtResource("5")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ih8xl"]
+atlas = ExtResource("6")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gpdbg"]
+atlas = ExtResource("7")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bhi0a"]
+atlas = ExtResource("8")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oxqk6"]
+atlas = ExtResource("9")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e4ivw"]
+atlas = ExtResource("10")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w57jy"]
+atlas = ExtResource("11")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ktmlj"]
+atlas = ExtResource("12")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o64ib"]
+atlas = ExtResource("13")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x4qaf"]
+atlas = ExtResource("14")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_42i0l"]
+atlas = ExtResource("15")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_atnbl"]
+atlas = ExtResource("16")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gwki2"]
+atlas = ExtResource("17")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cyagb"]
+atlas = ExtResource("18")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3s37c"]
+atlas = ExtResource("19")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i7ldu"]
+atlas = ExtResource("20")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fhdke"]
+atlas = ExtResource("21")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3wry8"]
+atlas = ExtResource("22")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2cilf"]
+atlas = ExtResource("22")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_otlip"]
+atlas = ExtResource("23")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hbhuh"]
+atlas = ExtResource("24")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_imciv"]
+atlas = ExtResource("25")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ewitw"]
+atlas = ExtResource("26")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q7fdx"]
+atlas = ExtResource("27")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n5vm1"]
+atlas = ExtResource("28")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dddnv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j8ofs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5sdkl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sgb17")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r2ufd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qyl4q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ih8xl")
+}],
+"loop": true,
+"name": &"correr",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gpdbg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bhi0a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oxqk6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e4ivw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w57jy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ktmlj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o64ib")
+}],
+"loop": true,
+"name": &"default",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x4qaf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_42i0l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_atnbl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gwki2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cyagb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3s37c")
+}],
+"loop": true,
+"name": &"inicioC",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i7ldu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fhdke")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3wry8")
+}],
+"loop": true,
+"name": &"inicioD",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2cilf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_otlip")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hbhuh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_imciv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ewitw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q7fdx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n5vm1")
+}],
+"loop": true,
+"name": &"maximo",
+"speed": 8.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yo3ga"]
+atlas = ExtResource("29")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yj2dm"]
+atlas = ExtResource("30")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4t0vb"]
+atlas = ExtResource("31")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cfas0"]
+atlas = ExtResource("32")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_23osa"]
+atlas = ExtResource("33")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dvs0w"]
+atlas = ExtResource("34")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_behls"]
+atlas = ExtResource("35")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c0d1b"]
+atlas = ExtResource("36")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_votvo"]
+atlas = ExtResource("37")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sekmx"]
+atlas = ExtResource("38")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u4btu"]
+atlas = ExtResource("39")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_av4xp"]
+atlas = ExtResource("40")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1xse8"]
+atlas = ExtResource("41")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hogte"]
+atlas = ExtResource("42")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lydpi"]
+atlas = ExtResource("43")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j1fba"]
+atlas = ExtResource("44")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fxi0s"]
+atlas = ExtResource("45")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c515c"]
+atlas = ExtResource("46")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u510s"]
+atlas = ExtResource("47")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_upthc"]
+atlas = ExtResource("48")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fys7g"]
+atlas = ExtResource("49")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_couuk"]
+atlas = ExtResource("50")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dk03j"]
+atlas = ExtResource("50")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_okxja"]
+atlas = ExtResource("51")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_03f1p"]
+atlas = ExtResource("52")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m62f7"]
+atlas = ExtResource("53")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q1nik"]
+atlas = ExtResource("54")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c0ci5"]
+atlas = ExtResource("55")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2uwre"]
+atlas = ExtResource("56")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kbju2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yo3ga")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yj2dm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4t0vb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cfas0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_23osa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dvs0w")
+}],
+"loop": true,
+"name": &"correr",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_behls")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c0d1b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_votvo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sekmx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u4btu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_av4xp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1xse8")
+}],
+"loop": true,
+"name": &"default",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hogte")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lydpi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j1fba")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fxi0s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c515c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u510s")
+}],
+"loop": true,
+"name": &"inicioC",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_upthc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fys7g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_couuk")
+}],
+"loop": true,
+"name": &"inicioD",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dk03j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_okxja")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_03f1p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m62f7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q1nik")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c0ci5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2uwre")
+}],
+"loop": true,
+"name": &"maximo",
+"speed": 8.0
+}]
+
+[node name="narita brian" type="CharacterBody2D" unique_id=1454333327]
+scale = Vector2(2, 2)
+
+[node name="movimiento" type="AnimatedSprite2D" parent="." unique_id=113778695]
+position = Vector2(32, 32)
+sprite_frames = SubResource("SpriteFrames_dddnv")
+animation = &"maximo"
+
+[node name="pelo" type="AnimatedSprite2D" parent="movimiento" unique_id=1642391936]
+sprite_frames = SubResource("SpriteFrames_kbju2")
+animation = &"maximo"

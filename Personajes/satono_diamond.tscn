@@ -1,0 +1,315 @@
+[gd_scene format=3 uid="uid://cpd3ly6bn43us"]
+
+[ext_resource type="Texture2D" uid="uid://bssm5mnw2hrs5" path="res://Assets/Personajes/Satono Diamond/sada102_00.png.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://dn3t3fr51j4xo" path="res://Assets/Personajes/Satono Diamond/sada102_01.png.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cjrgtshjjm1cm" path="res://Assets/Personajes/Satono Diamond/sada102_02.png.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://ca5avr8uwnchm" path="res://Assets/Personajes/Satono Diamond/sada102_03.png.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://djgmpq12wsv0w" path="res://Assets/Personajes/Satono Diamond/sada102_04.png.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://mqyp2vq1ln64" path="res://Assets/Personajes/Satono Diamond/sada102_05.png.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://c03y2oeo54dbn" path="res://Assets/Personajes/Satono Diamond/sada001A_00.png.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://bas16apv2o1au" path="res://Assets/Personajes/Satono Diamond/sada001A_01.png.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://buy2b83wrm7v" path="res://Assets/Personajes/Satono Diamond/sada001A_02.png.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://dufx0tugmj2j0" path="res://Assets/Personajes/Satono Diamond/sada100_00.png.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://bwdruv7qjxdny" path="res://Assets/Personajes/Satono Diamond/sada100_01.png.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://chp1ndb2gw07x" path="res://Assets/Personajes/Satono Diamond/sada100_02.png.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://isyc4nfuaxal" path="res://Assets/Personajes/Satono Diamond/sada100_03.png.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://dclfybivn78tv" path="res://Assets/Personajes/Satono Diamond/sada101_00.png.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://j84dpvvqy507" path="res://Assets/Personajes/Satono Diamond/sada101_01.png.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://uay7xxjpjifa" path="res://Assets/Personajes/Satono Diamond/sada101_02.png.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://cwtrm6ww2cykr" path="res://Assets/Personajes/Satono Diamond/sada101_03.png.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://cl7ccrmfcstdn" path="res://Assets/Personajes/Satono Diamond/sada101_04.png.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://che2ire3l660u" path="res://Assets/Personajes/Satono Diamond/sada101_05.png.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://cvp4jeqw3u7b0" path="res://Assets/Personajes/Satono Diamond/sada110_00.png.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://djh8ifki3df7b" path="res://Assets/Personajes/Satono Diamond/sada110_01.png.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://dlsudcx15pows" path="res://Assets/Personajes/Satono Diamond/sada111_00.png.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://cd7y66jvdhqk1" path="res://Assets/Personajes/Satono Diamond/sada111_01.png.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://5ymi7j4i4rk4" path="res://Assets/Personajes/Satono Diamond/sada111_02.png.png" id="24"]
+[ext_resource type="Texture2D" uid="uid://bao4cmj27rgw4" path="res://Assets/Personajes/Satono Diamond/sada111_03.png.png" id="25"]
+[ext_resource type="Texture2D" uid="uid://ricl0883dwa0" path="res://Assets/Personajes/Satono Diamond/sada111_04.png.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://bm3lf4sj5lb3h" path="res://Assets/Personajes/Satono Diamond/sada111_05.png.png" id="27"]
+[ext_resource type="Texture2D" uid="uid://dr3hoeofokr5q" path="res://Assets/Personajes/Satono Diamond/sada111_06.png.png" id="28"]
+[ext_resource type="Texture2D" uid="uid://blqjdb87gxwv0" path="res://Assets/Personajes/Satono Diamond/sada102_00r.png.png" id="29"]
+[ext_resource type="Texture2D" uid="uid://w7b3jorpyyke" path="res://Assets/Personajes/Satono Diamond/sada102_01r.png.png" id="30"]
+[ext_resource type="Texture2D" uid="uid://drg1asfxmcdib" path="res://Assets/Personajes/Satono Diamond/sada102_02r.png.png" id="31"]
+[ext_resource type="Texture2D" uid="uid://yb20ktg4nfiy" path="res://Assets/Personajes/Satono Diamond/sada102_03r.png.png" id="32"]
+[ext_resource type="Texture2D" uid="uid://c65k23tnospy8" path="res://Assets/Personajes/Satono Diamond/sada102_04r.png.png" id="33"]
+[ext_resource type="Texture2D" uid="uid://bmfbdl1llt81n" path="res://Assets/Personajes/Satono Diamond/sada102_05r.png.png" id="34"]
+[ext_resource type="Texture2D" uid="uid://dkqhg67lo2qpl" path="res://Assets/Personajes/Satono Diamond/sada001A_00l.png.png" id="35"]
+[ext_resource type="Texture2D" uid="uid://gbf5mby67sje" path="res://Assets/Personajes/Satono Diamond/sada001A_01l.png.png" id="36"]
+[ext_resource type="Texture2D" uid="uid://dleehwswm7bjp" path="res://Assets/Personajes/Satono Diamond/sada001A_02l.png.png" id="37"]
+[ext_resource type="Texture2D" uid="uid://c5p7wsecydkxr" path="res://Assets/Personajes/Satono Diamond/sada100_00l.png.png" id="38"]
+[ext_resource type="Texture2D" uid="uid://b6lfuojtocc0c" path="res://Assets/Personajes/Satono Diamond/sada100_01l.png.png" id="39"]
+[ext_resource type="Texture2D" uid="uid://60ftulxu3rmv" path="res://Assets/Personajes/Satono Diamond/sada100_02l.png.png" id="40"]
+[ext_resource type="Texture2D" uid="uid://qewtrv2qdac6" path="res://Assets/Personajes/Satono Diamond/sada100_03r.png.png" id="41"]
+[ext_resource type="Texture2D" uid="uid://boaasiutqqogo" path="res://Assets/Personajes/Satono Diamond/sada101_00l.png.png" id="42"]
+[ext_resource type="Texture2D" uid="uid://bamxxfjnrfgdp" path="res://Assets/Personajes/Satono Diamond/sada101_01l.png.png" id="43"]
+[ext_resource type="Texture2D" uid="uid://bn6y6hvm3msn0" path="res://Assets/Personajes/Satono Diamond/sada101_02l.png.png" id="44"]
+[ext_resource type="Texture2D" uid="uid://dilne6ialpk27" path="res://Assets/Personajes/Satono Diamond/sada101_03l.png.png" id="45"]
+[ext_resource type="Texture2D" uid="uid://ctjxg0dd6qssj" path="res://Assets/Personajes/Satono Diamond/sada101_04l.png.png" id="46"]
+[ext_resource type="Texture2D" uid="uid://c73r5skfr08be" path="res://Assets/Personajes/Satono Diamond/sada101_05l.png.png" id="47"]
+[ext_resource type="Texture2D" uid="uid://bbro05m2w4fav" path="res://Assets/Personajes/Satono Diamond/sada110_00r.png.png" id="48"]
+[ext_resource type="Texture2D" uid="uid://b30ecwpv8esq7" path="res://Assets/Personajes/Satono Diamond/sada110_01r.png.png" id="49"]
+[ext_resource type="Texture2D" uid="uid://bp7wmbi75apyl" path="res://Assets/Personajes/Satono Diamond/sada111_00r.png.png" id="50"]
+[ext_resource type="Texture2D" uid="uid://bs6vxpn11x2bq" path="res://Assets/Personajes/Satono Diamond/sada111_01r.png.png" id="51"]
+[ext_resource type="Texture2D" uid="uid://dhp1drv56sjul" path="res://Assets/Personajes/Satono Diamond/sada111_02r.png.png" id="52"]
+[ext_resource type="Texture2D" uid="uid://cd1dne82rmb8m" path="res://Assets/Personajes/Satono Diamond/sada111_03r.png.png" id="53"]
+[ext_resource type="Texture2D" uid="uid://7oji2ytffpd6" path="res://Assets/Personajes/Satono Diamond/sada111_04r.png.png" id="54"]
+[ext_resource type="Texture2D" uid="uid://0s0r4s25jmrk" path="res://Assets/Personajes/Satono Diamond/sada111_05r.png.png" id="55"]
+[ext_resource type="Texture2D" uid="uid://01q2ibvdntbm" path="res://Assets/Personajes/Satono Diamond/sada111_06r.png.png" id="56"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wu47t"]
+atlas = ExtResource("13")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_agulh"]
+atlas = ExtResource("22")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_p15f3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6")
+}],
+"loop": true,
+"name": &"correr",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wu47t")
+}],
+"loop": true,
+"name": &"default",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19")
+}],
+"loop": true,
+"name": &"inicioC",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22")
+}],
+"loop": true,
+"name": &"inicioD",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_agulh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28")
+}],
+"loop": true,
+"name": &"maximo",
+"speed": 8.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kw36d"]
+atlas = ExtResource("41")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t20w1"]
+atlas = ExtResource("50")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6xy7v"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("29")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34")
+}],
+"loop": true,
+"name": &"correr",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("35")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kw36d")
+}],
+"loop": true,
+"name": &"default",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("42")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47")
+}],
+"loop": true,
+"name": &"inicioC",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("48")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50")
+}],
+"loop": true,
+"name": &"inicioD",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t20w1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56")
+}],
+"loop": true,
+"name": &"maximo",
+"speed": 8.0
+}]
+
+[node name="SatonoDiamond" type="CharacterBody2D" unique_id=1454333327]
+scale = Vector2(2, 2)
+
+[node name="movimiento" type="AnimatedSprite2D" parent="." unique_id=339978274]
+position = Vector2(32, 32)
+sprite_frames = SubResource("SpriteFrames_p15f3")
+
+[node name="pelo" type="AnimatedSprite2D" parent="movimiento" unique_id=1789856603]
+sprite_frames = SubResource("SpriteFrames_6xy7v")
+animation = &"correr"

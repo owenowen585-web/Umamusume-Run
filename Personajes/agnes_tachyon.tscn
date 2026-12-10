@@ -1,0 +1,388 @@
+[gd_scene format=3 uid="uid://blu2rpwmn42ks"]
+
+[ext_resource type="Texture2D" uid="uid://b46xx0kmdu5mp" path="res://Assets/Personajes/Agnes Tachyon/agtc102_00.png.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://dd40kbqsqmpia" path="res://Assets/Personajes/Agnes Tachyon/agtc102_01.png.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://ib80nfugvr7s" path="res://Assets/Personajes/Agnes Tachyon/agtc102_02.png.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://dpqavdiugye7f" path="res://Assets/Personajes/Agnes Tachyon/agtc102_03.png.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://4lj2j8c42yrb" path="res://Assets/Personajes/Agnes Tachyon/agtc102_04.png.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://djeex11sfsdr6" path="res://Assets/Personajes/Agnes Tachyon/agtc102_05.png.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://d2ywc071dlmyc" path="res://Assets/Personajes/Agnes Tachyon/agtc001A_00.png.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://b43qyethxjlgb" path="res://Assets/Personajes/Agnes Tachyon/agtc001A_01.png.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://6bjsxtca51yq" path="res://Assets/Personajes/Agnes Tachyon/agtc001A_02.png.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://qoub1defdi3c" path="res://Assets/Personajes/Agnes Tachyon/agtc100_00.png.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://c05pcgkh88tow" path="res://Assets/Personajes/Agnes Tachyon/agtc100_01.png.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://yqdn55cefil5" path="res://Assets/Personajes/Agnes Tachyon/agtc100_02.png.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://d12eoe8yb35wd" path="res://Assets/Personajes/Agnes Tachyon/agtc100_03.png.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://mdhgd8fe8y1c" path="res://Assets/Personajes/Agnes Tachyon/agtc101_00.png.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://ciow06ekxbytj" path="res://Assets/Personajes/Agnes Tachyon/agtc101_01.png.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://bv3kwggyqha03" path="res://Assets/Personajes/Agnes Tachyon/agtc101_02.png.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://b6ecwhtumlbx6" path="res://Assets/Personajes/Agnes Tachyon/agtc101_03.png.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://r0pvxkvjviwf" path="res://Assets/Personajes/Agnes Tachyon/agtc101_04.png.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://b3x8tn2034wdx" path="res://Assets/Personajes/Agnes Tachyon/agtc101_05.png.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://c7q7d8drogyyv" path="res://Assets/Personajes/Agnes Tachyon/agtc110_00.png.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://euq5brke3ll6" path="res://Assets/Personajes/Agnes Tachyon/agtc110_01.png.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://bxtk04rvtv6qk" path="res://Assets/Personajes/Agnes Tachyon/agtc111_00.png.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://dl0shvnouk52r" path="res://Assets/Personajes/Agnes Tachyon/agtc111_01.png.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://w77cj62e6d3i" path="res://Assets/Personajes/Agnes Tachyon/agtc111_02.png.png" id="24"]
+[ext_resource type="Texture2D" uid="uid://bwwqqw4g7nqru" path="res://Assets/Personajes/Agnes Tachyon/agtc111_03.png.png" id="25"]
+[ext_resource type="Texture2D" uid="uid://k0nxvu003xnb" path="res://Assets/Personajes/Agnes Tachyon/agtc111_04.png.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://c8fxr51cn7gos" path="res://Assets/Personajes/Agnes Tachyon/agtc111_05.png.png" id="27"]
+[ext_resource type="Texture2D" uid="uid://buqycqmqhg716" path="res://Assets/Personajes/Agnes Tachyon/agtc111_06.png.png" id="28"]
+[ext_resource type="Texture2D" uid="uid://rir4eli0er05" path="res://Assets/Personajes/Agnes Tachyon/agtc102_00r.png.png" id="29"]
+[ext_resource type="Texture2D" uid="uid://cv7bwonnfxkge" path="res://Assets/Personajes/Agnes Tachyon/agtc102_01r.png.png" id="30"]
+[ext_resource type="Texture2D" uid="uid://dncpupcjjrrit" path="res://Assets/Personajes/Agnes Tachyon/agtc102_02r.png.png" id="31"]
+[ext_resource type="Texture2D" uid="uid://b2eclpnmbde6w" path="res://Assets/Personajes/Agnes Tachyon/agtc102_03r.png.png" id="32"]
+[ext_resource type="Texture2D" uid="uid://c3lc8w8u84fc0" path="res://Assets/Personajes/Agnes Tachyon/agtc102_04r.png.png" id="33"]
+[ext_resource type="Texture2D" uid="uid://bmy0pla82ndqc" path="res://Assets/Personajes/Agnes Tachyon/agtc102_05r.png.png" id="34"]
+[ext_resource type="Texture2D" uid="uid://12d3vcm8f0gm" path="res://Assets/Personajes/Agnes Tachyon/agtc001A_00r.png.png" id="35"]
+[ext_resource type="Texture2D" uid="uid://ck1ati38dqtyl" path="res://Assets/Personajes/Agnes Tachyon/agtc001A_01r.png.png" id="36"]
+[ext_resource type="Texture2D" uid="uid://cb0v01gpy1nd8" path="res://Assets/Personajes/Agnes Tachyon/agtc001A_02r.png.png" id="37"]
+[ext_resource type="Texture2D" uid="uid://wdxqdepa0fyl" path="res://Assets/Personajes/Agnes Tachyon/agtc100_00r.png.png" id="38"]
+[ext_resource type="Texture2D" uid="uid://do36rigxsl1sx" path="res://Assets/Personajes/Agnes Tachyon/agtc100_01r.png.png" id="39"]
+[ext_resource type="Texture2D" uid="uid://crl02ucdcyppn" path="res://Assets/Personajes/Agnes Tachyon/agtc100_02r.png.png" id="40"]
+[ext_resource type="Texture2D" uid="uid://p2wsmlrd4cbu" path="res://Assets/Personajes/Agnes Tachyon/agtc100_03r.png.png" id="41"]
+[ext_resource type="Texture2D" uid="uid://djm5xkbtfk3xx" path="res://Assets/Personajes/Agnes Tachyon/agtc101_00r.png.png" id="42"]
+[ext_resource type="Texture2D" uid="uid://i07kpmurvfo6" path="res://Assets/Personajes/Agnes Tachyon/agtc101_01r.png.png" id="43"]
+[ext_resource type="Texture2D" uid="uid://c0qpad8jgq823" path="res://Assets/Personajes/Agnes Tachyon/agtc101_02r.png.png" id="44"]
+[ext_resource type="Texture2D" uid="uid://citmf2ef0fexl" path="res://Assets/Personajes/Agnes Tachyon/agtc101_03r.png.png" id="45"]
+[ext_resource type="Texture2D" uid="uid://dj2y1q6ac8imj" path="res://Assets/Personajes/Agnes Tachyon/agtc101_04r.png.png" id="46"]
+[ext_resource type="Texture2D" uid="uid://bf0q6v4oc6qy2" path="res://Assets/Personajes/Agnes Tachyon/agtc101_05r.png.png" id="47"]
+[ext_resource type="Texture2D" uid="uid://xvc1naisn5qe" path="res://Assets/Personajes/Agnes Tachyon/agtc110_00r.png.png" id="48"]
+[ext_resource type="Texture2D" uid="uid://l1umbffoxreu" path="res://Assets/Personajes/Agnes Tachyon/agtc110_01r.png.png" id="49"]
+[ext_resource type="Texture2D" uid="uid://bmtv3rk3x7bt1" path="res://Assets/Personajes/Agnes Tachyon/agtc111_00r.png.png" id="50"]
+[ext_resource type="Texture2D" uid="uid://bpfdf7w35ox2j" path="res://Assets/Personajes/Agnes Tachyon/agtc111_01r.png.png" id="51"]
+[ext_resource type="Texture2D" uid="uid://iwvyxg26awes" path="res://Assets/Personajes/Agnes Tachyon/agtc111_02r.png.png" id="52"]
+[ext_resource type="Texture2D" uid="uid://ek132u2mku14" path="res://Assets/Personajes/Agnes Tachyon/agtc111_03r.png.png" id="53"]
+[ext_resource type="Texture2D" uid="uid://58ga0yiasbhx" path="res://Assets/Personajes/Agnes Tachyon/agtc111_04r.png.png" id="54"]
+[ext_resource type="Texture2D" uid="uid://bmq4b6pd1br2d" path="res://Assets/Personajes/Agnes Tachyon/agtc111_05r.png.png" id="55"]
+[ext_resource type="Texture2D" uid="uid://c1gb8geqgsqsx" path="res://Assets/Personajes/Agnes Tachyon/agtc111_06r.png.png" id="56"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hhrvs"]
+atlas = ExtResource("7")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ujnua"]
+atlas = ExtResource("8")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_88suh"]
+atlas = ExtResource("9")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fh4h6"]
+atlas = ExtResource("10")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q0bq1"]
+atlas = ExtResource("11")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d06j8"]
+atlas = ExtResource("12")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w6sd4"]
+atlas = ExtResource("13")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_awapa"]
+atlas = ExtResource("22")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_su76q"]
+atlas = ExtResource("23")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p82bi"]
+atlas = ExtResource("24")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gq4mi"]
+atlas = ExtResource("25")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gnunb"]
+atlas = ExtResource("26")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4xokl"]
+atlas = ExtResource("27")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x80fi"]
+atlas = ExtResource("28")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_11j5k"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6")
+}],
+"loop": true,
+"name": &"correr",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hhrvs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ujnua")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_88suh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fh4h6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q0bq1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d06j8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w6sd4")
+}],
+"loop": true,
+"name": &"default",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19")
+}],
+"loop": true,
+"name": &"inicioC",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22")
+}],
+"loop": true,
+"name": &"inicioD",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_awapa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_su76q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p82bi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gq4mi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gnunb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4xokl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x80fi")
+}],
+"loop": true,
+"name": &"maximo",
+"speed": 8.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4h8l4"]
+atlas = ExtResource("35")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1th7e"]
+atlas = ExtResource("36")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mo1ud"]
+atlas = ExtResource("37")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aiol0"]
+atlas = ExtResource("38")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_thhmy"]
+atlas = ExtResource("39")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n25so"]
+atlas = ExtResource("40")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yoiu3"]
+atlas = ExtResource("41")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3ej7n"]
+atlas = ExtResource("50")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_626hc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("29")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34")
+}],
+"loop": true,
+"name": &"correr",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4h8l4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1th7e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mo1ud")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aiol0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_thhmy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n25so")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yoiu3")
+}],
+"loop": true,
+"name": &"default",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("42")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47")
+}],
+"loop": true,
+"name": &"inicioC",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("48")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50")
+}],
+"loop": true,
+"name": &"inicioD",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3ej7n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56")
+}],
+"loop": true,
+"name": &"maximo",
+"speed": 8.0
+}]
+
+[node name="agnes tachyon" type="CharacterBody2D" unique_id=1454333327]
+scale = Vector2(2, 2)
+
+[node name="movimiento" type="AnimatedSprite2D" parent="." unique_id=339978274]
+position = Vector2(32, 32)
+sprite_frames = SubResource("SpriteFrames_11j5k")
+frame_progress = 0.8157353
+
+[node name="pelo" type="AnimatedSprite2D" parent="movimiento" unique_id=1789856603]
+sprite_frames = SubResource("SpriteFrames_626hc")
+frame_progress = 0.92263097

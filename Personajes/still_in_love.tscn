@@ -1,0 +1,458 @@
+[gd_scene format=3 uid="uid://b5nihcef1l632"]
+
+[ext_resource type="Texture2D" uid="uid://uyrwfnwdaqtx" path="res://Assets/Personajes/Still In Love/stil102_00s.png.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://bqa2nnuyew342" path="res://Assets/Personajes/Still In Love/stil102_01s.png.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://c155u328xobbx" path="res://Assets/Personajes/Still In Love/stil102_02s.png.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://c6asrb2woabeu" path="res://Assets/Personajes/Still In Love/stil102_03s.png.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://3d1dvis0qopa" path="res://Assets/Personajes/Still In Love/stil102_04s.png.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://05twa8mp24hf" path="res://Assets/Personajes/Still In Love/stil102_05s.png.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://dpuijngc10lxl" path="res://Assets/Personajes/Still In Love/stil100_00s.png.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://ckfh40loilt1c" path="res://Assets/Personajes/Still In Love/stil100_01s.png.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://b7mtegcecgfku" path="res://Assets/Personajes/Still In Love/stil100_02s.png.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://bg14212xjopif" path="res://Assets/Personajes/Still In Love/stil100_03s.png.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://b7p0gualh4q52" path="res://Assets/Personajes/Still In Love/stil101_00s.png.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://cawir7ck106m7" path="res://Assets/Personajes/Still In Love/stil101_01s.png.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://cfw62rx0ktqqh" path="res://Assets/Personajes/Still In Love/stil101_02s.png.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://4jf516tpd43u" path="res://Assets/Personajes/Still In Love/stil101_03s.png.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://ewpjiyewwffv" path="res://Assets/Personajes/Still In Love/stil101_04s.png.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://b2ivvq6qyi5ry" path="res://Assets/Personajes/Still In Love/stil101_05s.png.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://cwk24rx54r4de" path="res://Assets/Personajes/Still In Love/stil110_00s.png.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://f8nbblfq2sfa" path="res://Assets/Personajes/Still In Love/stil110_01s.png.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://8a1k30uxv34o" path="res://Assets/Personajes/Still In Love/stil111_00s.png.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://c7emtl6jk2rjm" path="res://Assets/Personajes/Still In Love/stil111_01s.png.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://c0vrmt4wwiiwj" path="res://Assets/Personajes/Still In Love/stil111_02s.png.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://nwa8bsuqh4re" path="res://Assets/Personajes/Still In Love/stil111_03s.png.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://qwfo3p6f5had" path="res://Assets/Personajes/Still In Love/stil111_04s.png.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://bua53vksqvph7" path="res://Assets/Personajes/Still In Love/stil111_05s.png.png" id="24"]
+[ext_resource type="Texture2D" uid="uid://cs73d68471dcy" path="res://Assets/Personajes/Still In Love/stil102_00r.png.png" id="25"]
+[ext_resource type="Texture2D" uid="uid://gs6o6qcrs5bg" path="res://Assets/Personajes/Still In Love/stil102_01r.png.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://doscnsngqbqq2" path="res://Assets/Personajes/Still In Love/stil102_02r.png.png" id="27"]
+[ext_resource type="Texture2D" uid="uid://dmtgq70iouy6j" path="res://Assets/Personajes/Still In Love/stil102_03r.png.png" id="28"]
+[ext_resource type="Texture2D" uid="uid://bl3dy2bvoggbm" path="res://Assets/Personajes/Still In Love/stil102_04r.png.png" id="29"]
+[ext_resource type="Texture2D" uid="uid://cjmujep2d0ave" path="res://Assets/Personajes/Still In Love/stil102_05r.png.png" id="30"]
+[ext_resource type="Texture2D" uid="uid://c07eikgm38mk2" path="res://Assets/Personajes/Still In Love/stil100_00r.png.png" id="31"]
+[ext_resource type="Texture2D" uid="uid://gplcsyx1ci5i" path="res://Assets/Personajes/Still In Love/stil100_01r.png.png" id="32"]
+[ext_resource type="Texture2D" uid="uid://b25qhgrgq02t8" path="res://Assets/Personajes/Still In Love/stil100_02r.png.png" id="33"]
+[ext_resource type="Texture2D" uid="uid://dddp22ghekxtt" path="res://Assets/Personajes/Still In Love/stil100_03r.png.png" id="34"]
+[ext_resource type="Texture2D" uid="uid://d3sjv28mjr4uj" path="res://Assets/Personajes/Still In Love/stil101_00r.png.png" id="35"]
+[ext_resource type="Texture2D" uid="uid://bdky7m8akmfa4" path="res://Assets/Personajes/Still In Love/stil101_01r.png.png" id="36"]
+[ext_resource type="Texture2D" uid="uid://c58nwa5kcwxw3" path="res://Assets/Personajes/Still In Love/stil101_02r.png.png" id="37"]
+[ext_resource type="Texture2D" uid="uid://pn77n3lexlrm" path="res://Assets/Personajes/Still In Love/stil101_03r.png.png" id="38"]
+[ext_resource type="Texture2D" uid="uid://tlo7m6y6m3w6" path="res://Assets/Personajes/Still In Love/stil101_04r.png.png" id="39"]
+[ext_resource type="Texture2D" uid="uid://bwbckyngvbrlt" path="res://Assets/Personajes/Still In Love/stil101_05r.png.png" id="40"]
+[ext_resource type="Texture2D" uid="uid://wdhxfyvkbsc8" path="res://Assets/Personajes/Still In Love/stil110_00r.png.png" id="41"]
+[ext_resource type="Texture2D" uid="uid://bs5hxgt8e4tul" path="res://Assets/Personajes/Still In Love/stil110_01r.png.png" id="42"]
+[ext_resource type="Texture2D" uid="uid://csfts7ut0ggoc" path="res://Assets/Personajes/Still In Love/stil111_00r.png.png" id="43"]
+[ext_resource type="Texture2D" uid="uid://dcui8ykfjo23" path="res://Assets/Personajes/Still In Love/stil111_01r.png.png" id="44"]
+[ext_resource type="Texture2D" uid="uid://c54gq0kejokdj" path="res://Assets/Personajes/Still In Love/stil111_02r.png.png" id="45"]
+[ext_resource type="Texture2D" uid="uid://bies8ltftj1b7" path="res://Assets/Personajes/Still In Love/stil111_03r.png.png" id="46"]
+[ext_resource type="Texture2D" uid="uid://ctqqkv2ccry4h" path="res://Assets/Personajes/Still In Love/stil111_04r.png.png" id="47"]
+[ext_resource type="Texture2D" uid="uid://bddm2o4bgq4kq" path="res://Assets/Personajes/Still In Love/stil111_05r.png.png" id="48"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_25m0v"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i1h8l"]
+atlas = ExtResource("2")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j33rb"]
+atlas = ExtResource("3")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kfwrl"]
+atlas = ExtResource("4")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_60mo2"]
+atlas = ExtResource("5")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yhnqr"]
+atlas = ExtResource("6")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c0ofy"]
+atlas = ExtResource("7")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q0hl1"]
+atlas = ExtResource("8")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ns865"]
+atlas = ExtResource("9")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_41del"]
+atlas = ExtResource("10")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_odpw6"]
+atlas = ExtResource("11")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uqiqs"]
+atlas = ExtResource("12")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hbt5o"]
+atlas = ExtResource("13")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5p6wq"]
+atlas = ExtResource("14")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_loj4f"]
+atlas = ExtResource("15")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pjctp"]
+atlas = ExtResource("16")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mkjbt"]
+atlas = ExtResource("17")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oyubp"]
+atlas = ExtResource("18")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oiuc0"]
+atlas = ExtResource("19")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7uiq0"]
+atlas = ExtResource("19")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2k26v"]
+atlas = ExtResource("20")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dd0qj"]
+atlas = ExtResource("21")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v1ryn"]
+atlas = ExtResource("22")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wkopb"]
+atlas = ExtResource("23")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rl4w1"]
+atlas = ExtResource("24")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_oiuc0"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_25m0v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i1h8l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j33rb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kfwrl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_60mo2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yhnqr")
+}],
+"loop": true,
+"name": &"Correr",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c0ofy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q0hl1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ns865")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_41del")
+}],
+"loop": true,
+"name": &"default",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_odpw6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uqiqs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hbt5o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5p6wq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_loj4f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pjctp")
+}],
+"loop": true,
+"name": &"inicioC",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mkjbt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oyubp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oiuc0")
+}],
+"loop": true,
+"name": &"inicioD",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7uiq0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2k26v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dd0qj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v1ryn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wkopb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rl4w1")
+}],
+"loop": true,
+"name": &"maximo",
+"speed": 8.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0a4as"]
+atlas = ExtResource("25")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hqpml"]
+atlas = ExtResource("26")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jn443"]
+atlas = ExtResource("27")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ym0of"]
+atlas = ExtResource("28")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hh53d"]
+atlas = ExtResource("29")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t0tt6"]
+atlas = ExtResource("30")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r4d3v"]
+atlas = ExtResource("31")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gppf5"]
+atlas = ExtResource("32")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dsuu5"]
+atlas = ExtResource("33")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s0y51"]
+atlas = ExtResource("34")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_toiix"]
+atlas = ExtResource("35")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mtvup"]
+atlas = ExtResource("36")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n02b2"]
+atlas = ExtResource("37")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yw18i"]
+atlas = ExtResource("38")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1r7e3"]
+atlas = ExtResource("39")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1jsx2"]
+atlas = ExtResource("40")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lvd41"]
+atlas = ExtResource("41")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1o37s"]
+atlas = ExtResource("42")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ihxxh"]
+atlas = ExtResource("43")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tb2be"]
+atlas = ExtResource("44")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gtk0r"]
+atlas = ExtResource("45")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nccq8"]
+atlas = ExtResource("46")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n1265"]
+atlas = ExtResource("47")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_04mv6"]
+atlas = ExtResource("48")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_25m0v"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0a4as")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hqpml")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jn443")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ym0of")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hh53d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t0tt6")
+}],
+"loop": true,
+"name": &"Correr",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r4d3v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gppf5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dsuu5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s0y51")
+}],
+"loop": true,
+"name": &"default",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_toiix")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mtvup")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n02b2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yw18i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1r7e3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1jsx2")
+}],
+"loop": true,
+"name": &"inicioC",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lvd41")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1o37s")
+}],
+"loop": true,
+"name": &"inicioD",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ihxxh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tb2be")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gtk0r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nccq8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n1265")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_04mv6")
+}],
+"loop": true,
+"name": &"maximo",
+"speed": 8.0
+}]
+
+[node name="Still In Love" type="CharacterBody2D" unique_id=330263693]
+
+[node name="movimiento" type="AnimatedSprite2D" parent="." unique_id=851437132]
+position = Vector2(32, 32)
+sprite_frames = SubResource("SpriteFrames_oiuc0")
+
+[node name="pelo" type="AnimatedSprite2D" parent="movimiento" unique_id=409120231]
+sprite_frames = SubResource("SpriteFrames_25m0v")

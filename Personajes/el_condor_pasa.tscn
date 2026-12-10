@@ -1,0 +1,521 @@
+[gd_scene format=3 uid="uid://corcvrxbooaf5"]
+
+[ext_resource type="Texture2D" uid="uid://cdkmn5uujwhwj" path="res://Assets/Personajes/El Condor Pasa/elcn102_00.png.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://ct5n0scnhymfl" path="res://Assets/Personajes/El Condor Pasa/elcn102_01.png.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://tin4qm68o4my" path="res://Assets/Personajes/El Condor Pasa/elcn102_02.png.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://isv04uxql1df" path="res://Assets/Personajes/El Condor Pasa/elcn102_03.png.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://d1ky8tqwgq8px" path="res://Assets/Personajes/El Condor Pasa/elcn102_04.png.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://b15raetiy2vm7" path="res://Assets/Personajes/El Condor Pasa/elcn102_05.png.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://d2jyv011x0slq" path="res://Assets/Personajes/El Condor Pasa/elcn001A_00.png.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://dluesxebeue0a" path="res://Assets/Personajes/El Condor Pasa/elcn001A_01.png.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://b2urrowjbtp1p" path="res://Assets/Personajes/El Condor Pasa/elcn001A_02.png.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://bvp55usctc0ep" path="res://Assets/Personajes/El Condor Pasa/elcn100_00.png.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://bfrgopx5qjevx" path="res://Assets/Personajes/El Condor Pasa/elcn100_01.png.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://cd6ptiexlvyg5" path="res://Assets/Personajes/El Condor Pasa/elcn100_02.png.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://b7fbsxrk8vm27" path="res://Assets/Personajes/El Condor Pasa/elcn100_03.png.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://c4r1m546vfk5n" path="res://Assets/Personajes/El Condor Pasa/elcn101_00.png.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://0t3tveeu5tu7" path="res://Assets/Personajes/El Condor Pasa/elcn101_01.png.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://do815wg83f0vu" path="res://Assets/Personajes/El Condor Pasa/elcn101_02.png.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://do4g8fjwut66r" path="res://Assets/Personajes/El Condor Pasa/elcn101_03.png.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://2ubeqkyactwr" path="res://Assets/Personajes/El Condor Pasa/elcn101_04.png.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://dxr0ahup8vf0n" path="res://Assets/Personajes/El Condor Pasa/elcn101_05.png.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://0og12lvwntg0" path="res://Assets/Personajes/El Condor Pasa/elcn110_00.png.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://b0rjovc0qc7a4" path="res://Assets/Personajes/El Condor Pasa/elcn110_01.png.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://b0vh4hde0txdt" path="res://Assets/Personajes/El Condor Pasa/elcn111_00.png.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://cgtaciyl74ogt" path="res://Assets/Personajes/El Condor Pasa/elcn111_01.png.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://dydxaagvk0oe1" path="res://Assets/Personajes/El Condor Pasa/elcn111_02.png.png" id="24"]
+[ext_resource type="Texture2D" uid="uid://ddpvbpes3kho" path="res://Assets/Personajes/El Condor Pasa/elcn111_03.png.png" id="25"]
+[ext_resource type="Texture2D" uid="uid://d4lgtj4lb6j0d" path="res://Assets/Personajes/El Condor Pasa/elcn111_04.png.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://d0asaoci0ncqg" path="res://Assets/Personajes/El Condor Pasa/elcn111_05.png.png" id="27"]
+[ext_resource type="Texture2D" uid="uid://c4g3r36ekyuuc" path="res://Assets/Personajes/El Condor Pasa/elcn111_06.png.png" id="28"]
+[ext_resource type="Texture2D" uid="uid://idl8abavyewg" path="res://Assets/Personajes/El Condor Pasa/elcn102_00r.png.png" id="29"]
+[ext_resource type="Texture2D" uid="uid://c54gwb6oys00x" path="res://Assets/Personajes/El Condor Pasa/elcn102_01r.png.png" id="30"]
+[ext_resource type="Texture2D" uid="uid://bwrced8cwerg2" path="res://Assets/Personajes/El Condor Pasa/elcn102_02r.png.png" id="31"]
+[ext_resource type="Texture2D" uid="uid://htkmf4uo7ur6" path="res://Assets/Personajes/El Condor Pasa/elcn102_03r.png.png" id="32"]
+[ext_resource type="Texture2D" uid="uid://1rgrah1v6xdt" path="res://Assets/Personajes/El Condor Pasa/elcn102_04r.png.png" id="33"]
+[ext_resource type="Texture2D" uid="uid://6gks064qrhto" path="res://Assets/Personajes/El Condor Pasa/elcn102_05r.png.png" id="34"]
+[ext_resource type="Texture2D" uid="uid://dencu43wfnqc3" path="res://Assets/Personajes/El Condor Pasa/elcn001A_00r.png.png" id="35"]
+[ext_resource type="Texture2D" uid="uid://epkskh15s11r" path="res://Assets/Personajes/El Condor Pasa/elcn001A_01r.png.png" id="36"]
+[ext_resource type="Texture2D" uid="uid://kbdwlkjahuli" path="res://Assets/Personajes/El Condor Pasa/elcn001A_02r.png.png" id="37"]
+[ext_resource type="Texture2D" uid="uid://djrjym554uk27" path="res://Assets/Personajes/El Condor Pasa/elcn100_00r.png.png" id="38"]
+[ext_resource type="Texture2D" uid="uid://biji8gayy3pnu" path="res://Assets/Personajes/El Condor Pasa/elcn100_01r.png.png" id="39"]
+[ext_resource type="Texture2D" uid="uid://c3pir1rw6pemx" path="res://Assets/Personajes/El Condor Pasa/elcn100_02r.png.png" id="40"]
+[ext_resource type="Texture2D" uid="uid://c47440j2kkjbo" path="res://Assets/Personajes/El Condor Pasa/elcn100_03r.png.png" id="41"]
+[ext_resource type="Texture2D" uid="uid://cl8ns5wnav4y0" path="res://Assets/Personajes/El Condor Pasa/elcn101_00r.png.png" id="42"]
+[ext_resource type="Texture2D" uid="uid://btkfp40o48dmm" path="res://Assets/Personajes/El Condor Pasa/elcn101_01r.png.png" id="43"]
+[ext_resource type="Texture2D" uid="uid://muh8owrvt6am" path="res://Assets/Personajes/El Condor Pasa/elcn101_02r.png.png" id="44"]
+[ext_resource type="Texture2D" uid="uid://vm6j1d7g82g8" path="res://Assets/Personajes/El Condor Pasa/elcn101_03r.png.png" id="45"]
+[ext_resource type="Texture2D" uid="uid://p5d8ykpf2myx" path="res://Assets/Personajes/El Condor Pasa/elcn101_04r.png.png" id="46"]
+[ext_resource type="Texture2D" uid="uid://cs1a7ykbxh8lf" path="res://Assets/Personajes/El Condor Pasa/elcn101_05r.png.png" id="47"]
+[ext_resource type="Texture2D" uid="uid://b15kg0x6l5uhd" path="res://Assets/Personajes/El Condor Pasa/elcn110_00r.png.png" id="48"]
+[ext_resource type="Texture2D" uid="uid://b1nbt3oo4a53s" path="res://Assets/Personajes/El Condor Pasa/elcn110_01r.png.png" id="49"]
+[ext_resource type="Texture2D" uid="uid://dj4nop7hjmfp6" path="res://Assets/Personajes/El Condor Pasa/elcn111_00r.png.png" id="50"]
+[ext_resource type="Texture2D" uid="uid://cv4il5gaos7a4" path="res://Assets/Personajes/El Condor Pasa/elcn111_01r.png.png" id="51"]
+[ext_resource type="Texture2D" uid="uid://c08iod1osrf2h" path="res://Assets/Personajes/El Condor Pasa/elcn111_02r.png.png" id="52"]
+[ext_resource type="Texture2D" uid="uid://3wjb1k0as67e" path="res://Assets/Personajes/El Condor Pasa/elcn111_03r.png.png" id="53"]
+[ext_resource type="Texture2D" uid="uid://dos3rddk6xh7c" path="res://Assets/Personajes/El Condor Pasa/elcn111_04r.png.png" id="54"]
+[ext_resource type="Texture2D" uid="uid://d4ca24qce8k3c" path="res://Assets/Personajes/El Condor Pasa/elcn111_05r.png.png" id="55"]
+[ext_resource type="Texture2D" uid="uid://j3ulfq0iywhw" path="res://Assets/Personajes/El Condor Pasa/elcn111_06r.png.png" id="56"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t4rt8"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s1cs2"]
+atlas = ExtResource("2")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n3ghu"]
+atlas = ExtResource("3")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1mbri"]
+atlas = ExtResource("4")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ppahw"]
+atlas = ExtResource("5")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fkv68"]
+atlas = ExtResource("6")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5xkyo"]
+atlas = ExtResource("7")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b7iud"]
+atlas = ExtResource("8")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nxljp"]
+atlas = ExtResource("9")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3al66"]
+atlas = ExtResource("10")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u3wvs"]
+atlas = ExtResource("11")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uillo"]
+atlas = ExtResource("12")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2dp24"]
+atlas = ExtResource("13")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sjmn4"]
+atlas = ExtResource("14")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qr30y"]
+atlas = ExtResource("15")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b7o77"]
+atlas = ExtResource("16")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_otog2"]
+atlas = ExtResource("17")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3igul"]
+atlas = ExtResource("18")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jc5ng"]
+atlas = ExtResource("19")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nblee"]
+atlas = ExtResource("20")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4l2th"]
+atlas = ExtResource("21")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3ivpo"]
+atlas = ExtResource("22")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0vgeh"]
+atlas = ExtResource("23")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sw1hp"]
+atlas = ExtResource("24")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g27pn"]
+atlas = ExtResource("25")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_en1ca"]
+atlas = ExtResource("26")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lgwun"]
+atlas = ExtResource("27")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wsxc4"]
+atlas = ExtResource("28")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dfr01"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t4rt8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s1cs2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n3ghu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1mbri")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ppahw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fkv68")
+}],
+"loop": true,
+"name": &"correr",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5xkyo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b7iud")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nxljp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3al66")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u3wvs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uillo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2dp24")
+}],
+"loop": true,
+"name": &"default",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sjmn4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qr30y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b7o77")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_otog2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3igul")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jc5ng")
+}],
+"loop": true,
+"name": &"inicio C",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nblee")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4l2th")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3ivpo")
+}],
+"loop": true,
+"name": &"inicio D",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0vgeh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sw1hp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g27pn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_en1ca")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lgwun")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wsxc4")
+}],
+"loop": true,
+"name": &"maximo",
+"speed": 8.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h5707"]
+atlas = ExtResource("29")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mefqy"]
+atlas = ExtResource("30")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j7n4j"]
+atlas = ExtResource("31")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m2fbq"]
+atlas = ExtResource("32")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_874k5"]
+atlas = ExtResource("33")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ilbyj"]
+atlas = ExtResource("34")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ufclo"]
+atlas = ExtResource("35")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d8xms"]
+atlas = ExtResource("36")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ecwrr"]
+atlas = ExtResource("37")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8nbnu"]
+atlas = ExtResource("38")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kq128"]
+atlas = ExtResource("39")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kw4d4"]
+atlas = ExtResource("40")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_13wid"]
+atlas = ExtResource("41")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r5goh"]
+atlas = ExtResource("42")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x6846"]
+atlas = ExtResource("43")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0ispk"]
+atlas = ExtResource("44")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6nhbh"]
+atlas = ExtResource("45")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r7ao8"]
+atlas = ExtResource("46")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3v7g4"]
+atlas = ExtResource("47")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_unknl"]
+atlas = ExtResource("48")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ds8sa"]
+atlas = ExtResource("49")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_enyvk"]
+atlas = ExtResource("50")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wudhl"]
+atlas = ExtResource("51")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8ucx2"]
+atlas = ExtResource("52")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bna1u"]
+atlas = ExtResource("53")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6o645"]
+atlas = ExtResource("54")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y587u"]
+atlas = ExtResource("55")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6c8is"]
+atlas = ExtResource("56")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rjbgg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h5707")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mefqy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j7n4j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m2fbq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_874k5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ilbyj")
+}],
+"loop": true,
+"name": &"correr",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ufclo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d8xms")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ecwrr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8nbnu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kq128")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kw4d4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_13wid")
+}],
+"loop": true,
+"name": &"default",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r5goh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x6846")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0ispk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6nhbh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r7ao8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3v7g4")
+}],
+"loop": true,
+"name": &"inicio C",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_unknl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ds8sa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_enyvk")
+}],
+"loop": true,
+"name": &"inicio D",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wudhl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8ucx2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bna1u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6o645")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y587u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6c8is")
+}],
+"loop": true,
+"name": &"maximo",
+"speed": 8.0
+}]
+
+[node name="el condor pasa" type="CharacterBody2D" unique_id=1454333327]
+scale = Vector2(2, 2)
+
+[node name="movimiento" type="AnimatedSprite2D" parent="." unique_id=1228063899]
+position = Vector2(32, 32)
+sprite_frames = SubResource("SpriteFrames_dfr01")
+animation = &"maximo"
+frame_progress = 0.7355736
+
+[node name="pelo" type="AnimatedSprite2D" parent="movimiento" unique_id=963065880]
+position = Vector2(0, -0.5)
+sprite_frames = SubResource("SpriteFrames_rjbgg")
+animation = &"maximo"
+frame_progress = 0.87154895

@@ -1,0 +1,532 @@
+[gd_scene format=3 uid="uid://djbuddhhw3c6c"]
+
+[ext_resource type="Texture2D" uid="uid://daj8pc6ka27a7" path="res://Assets/Personajes/Tokai Teio/toti102_00.png.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://b8tibrc66nads" path="res://Assets/Personajes/Tokai Teio/toti102_01.png.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://dapljtqyok661" path="res://Assets/Personajes/Tokai Teio/toti102_02.png.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://4rv5nsladtx8" path="res://Assets/Personajes/Tokai Teio/toti102_03.png.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://byaym7hg1ghos" path="res://Assets/Personajes/Tokai Teio/toti102_04.png.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://cmihg3etv8moh" path="res://Assets/Personajes/Tokai Teio/toti102_05.png.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://lonxsfcgh637" path="res://Assets/Personajes/Tokai Teio/toti001A_00.png.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://no7gd888rwm2" path="res://Assets/Personajes/Tokai Teio/toti001A_01.png.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://6f13rbedwlqe" path="res://Assets/Personajes/Tokai Teio/toti001A_02.png.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://34xtke2cav7d" path="res://Assets/Personajes/Tokai Teio/toti100_00.png.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://d37lobic2xtno" path="res://Assets/Personajes/Tokai Teio/toti100_01.png.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://bd6k1qyt2dlh7" path="res://Assets/Personajes/Tokai Teio/toti100_02.png.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://7aaf5cn7tb81" path="res://Assets/Personajes/Tokai Teio/toti100_03.png.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://bf501ld4voed2" path="res://Assets/Personajes/Tokai Teio/toti101_00.png.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://d0yb733ixdksy" path="res://Assets/Personajes/Tokai Teio/toti101_01.png.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://ddmvdg1svdwkn" path="res://Assets/Personajes/Tokai Teio/toti101_02.png.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://cewkch2n3g2ri" path="res://Assets/Personajes/Tokai Teio/toti101_03.png.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://bmxgh7r6akhrw" path="res://Assets/Personajes/Tokai Teio/toti101_04.png.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://bh2yuqk48pt0x" path="res://Assets/Personajes/Tokai Teio/toti101_05.png.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://xy054djeflvt" path="res://Assets/Personajes/Tokai Teio/toti110_00.png.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://4p654vnatbtc" path="res://Assets/Personajes/Tokai Teio/toti110_01.png.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://5nc0gnbf5xkd" path="res://Assets/Personajes/Tokai Teio/toti111_00.png.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://boig00ut6q4c2" path="res://Assets/Personajes/Tokai Teio/toti111_01.png.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://b2b7upew8vcig" path="res://Assets/Personajes/Tokai Teio/toti111_02.png.png" id="24"]
+[ext_resource type="Texture2D" uid="uid://c4jf8ikjbs6mu" path="res://Assets/Personajes/Tokai Teio/toti111_03.png.png" id="25"]
+[ext_resource type="Texture2D" uid="uid://bcjqghpidx5x" path="res://Assets/Personajes/Tokai Teio/toti111_04.png.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://fortk4tqyh2n" path="res://Assets/Personajes/Tokai Teio/toti111_05.png.png" id="27"]
+[ext_resource type="Texture2D" uid="uid://1rb2js031gw0" path="res://Assets/Personajes/Tokai Teio/toti111_06.png.png" id="28"]
+[ext_resource type="Texture2D" uid="uid://bhx5cja6sto0g" path="res://Assets/Personajes/Tokai Teio/toti102_00r.png.png" id="29"]
+[ext_resource type="Texture2D" uid="uid://dkoevw3edu522" path="res://Assets/Personajes/Tokai Teio/toti102_01r.png.png" id="30"]
+[ext_resource type="Texture2D" uid="uid://cof28wkxl4jf3" path="res://Assets/Personajes/Tokai Teio/toti102_02r.png.png" id="31"]
+[ext_resource type="Texture2D" uid="uid://dpe102onj1tjm" path="res://Assets/Personajes/Tokai Teio/toti102_03r.png.png" id="32"]
+[ext_resource type="Texture2D" uid="uid://c6khj7n4276o7" path="res://Assets/Personajes/Tokai Teio/toti102_04r.png.png" id="33"]
+[ext_resource type="Texture2D" uid="uid://cfi3vsw14xh1w" path="res://Assets/Personajes/Tokai Teio/toti102_05r.png.png" id="34"]
+[ext_resource type="Texture2D" uid="uid://obtp3g4twlck" path="res://Assets/Personajes/Tokai Teio/toti001A_00r.png.png" id="35"]
+[ext_resource type="Texture2D" uid="uid://2763dub4pj6o" path="res://Assets/Personajes/Tokai Teio/toti001A_01r.png.png" id="36"]
+[ext_resource type="Texture2D" uid="uid://c1auppctyg7e5" path="res://Assets/Personajes/Tokai Teio/toti001A_02r.png.png" id="37"]
+[ext_resource type="Texture2D" uid="uid://c2r4ct6et6yrk" path="res://Assets/Personajes/Tokai Teio/toti100_00r.png.png" id="38"]
+[ext_resource type="Texture2D" uid="uid://dtedyv7rhqv6f" path="res://Assets/Personajes/Tokai Teio/toti100_01r.png.png" id="39"]
+[ext_resource type="Texture2D" uid="uid://gcfgel7ia0yo" path="res://Assets/Personajes/Tokai Teio/toti100_02r.png.png" id="40"]
+[ext_resource type="Texture2D" uid="uid://dous7ukqoeiyr" path="res://Assets/Personajes/Tokai Teio/toti100_03r.png.png" id="41"]
+[ext_resource type="Texture2D" uid="uid://bxdn1mlbkirp8" path="res://Assets/Personajes/Tokai Teio/toti101_00r.png.png" id="42"]
+[ext_resource type="Texture2D" uid="uid://b3mnrq8qebgxf" path="res://Assets/Personajes/Tokai Teio/toti101_01r.png.png" id="43"]
+[ext_resource type="Texture2D" uid="uid://da8fr8mqc1wf0" path="res://Assets/Personajes/Tokai Teio/toti101_02r.png.png" id="44"]
+[ext_resource type="Texture2D" uid="uid://bbvm06p6x6txh" path="res://Assets/Personajes/Tokai Teio/toti101_03r.png.png" id="45"]
+[ext_resource type="Texture2D" uid="uid://dddkxdcsg1gn3" path="res://Assets/Personajes/Tokai Teio/toti101_04r.png.png" id="46"]
+[ext_resource type="Texture2D" uid="uid://gup0gj3er5dr" path="res://Assets/Personajes/Tokai Teio/toti101_05r.png.png" id="47"]
+[ext_resource type="Texture2D" uid="uid://c357ift7euwvu" path="res://Assets/Personajes/Tokai Teio/toti110_00r.png.png" id="48"]
+[ext_resource type="Texture2D" uid="uid://pemscp0rcwgi" path="res://Assets/Personajes/Tokai Teio/toti110_01r.png.png" id="49"]
+[ext_resource type="Texture2D" uid="uid://67t185urati3" path="res://Assets/Personajes/Tokai Teio/toti111_00r.png.png" id="50"]
+[ext_resource type="Texture2D" uid="uid://bal7aea1nbqcn" path="res://Assets/Personajes/Tokai Teio/toti111_01r.png.png" id="51"]
+[ext_resource type="Texture2D" uid="uid://0un4l7ju1icf" path="res://Assets/Personajes/Tokai Teio/toti111_02r.png.png" id="52"]
+[ext_resource type="Texture2D" uid="uid://cexpxk5ee7w33" path="res://Assets/Personajes/Tokai Teio/toti111_03r.png.png" id="53"]
+[ext_resource type="Texture2D" uid="uid://bigdw7sxywacm" path="res://Assets/Personajes/Tokai Teio/toti111_04r.png.png" id="54"]
+[ext_resource type="Texture2D" uid="uid://c8gwksfemgno3" path="res://Assets/Personajes/Tokai Teio/toti111_05r.png.png" id="55"]
+[ext_resource type="Texture2D" uid="uid://bcccqxy2j3i7j" path="res://Assets/Personajes/Tokai Teio/toti111_06r.png.png" id="56"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lfxqc"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cm71j"]
+atlas = ExtResource("2")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mg3mg"]
+atlas = ExtResource("3")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k7qrf"]
+atlas = ExtResource("4")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qnwnw"]
+atlas = ExtResource("5")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vbuva"]
+atlas = ExtResource("6")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8s6lr"]
+atlas = ExtResource("7")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bn38k"]
+atlas = ExtResource("8")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_trmb0"]
+atlas = ExtResource("9")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3p3nq"]
+atlas = ExtResource("10")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sxfj5"]
+atlas = ExtResource("11")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ngc1h"]
+atlas = ExtResource("12")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nr2up"]
+atlas = ExtResource("13")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iwlms"]
+atlas = ExtResource("14")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mx6qo"]
+atlas = ExtResource("15")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_me2au"]
+atlas = ExtResource("16")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gx5q5"]
+atlas = ExtResource("17")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gvtfh"]
+atlas = ExtResource("18")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x4qch"]
+atlas = ExtResource("19")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x34f3"]
+atlas = ExtResource("20")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hjmju"]
+atlas = ExtResource("21")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uggkr"]
+atlas = ExtResource("22")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_upcrh"]
+atlas = ExtResource("22")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o5lq3"]
+atlas = ExtResource("23")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_25rln"]
+atlas = ExtResource("24")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_skpbh"]
+atlas = ExtResource("25")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nqe58"]
+atlas = ExtResource("26")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qv0nv"]
+atlas = ExtResource("27")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ffymf"]
+atlas = ExtResource("28")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dddnv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lfxqc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cm71j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mg3mg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k7qrf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qnwnw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vbuva")
+}],
+"loop": true,
+"name": &"correr",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8s6lr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bn38k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_trmb0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3p3nq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sxfj5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ngc1h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nr2up")
+}],
+"loop": true,
+"name": &"default",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iwlms")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mx6qo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_me2au")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gx5q5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gvtfh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x4qch")
+}],
+"loop": true,
+"name": &"inicioC",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x34f3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hjmju")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uggkr")
+}],
+"loop": true,
+"name": &"inicioD",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_upcrh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o5lq3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_25rln")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_skpbh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nqe58")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qv0nv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ffymf")
+}],
+"loop": true,
+"name": &"maximo",
+"speed": 8.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_15v4u"]
+atlas = ExtResource("29")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6om7o"]
+atlas = ExtResource("30")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qaa5m"]
+atlas = ExtResource("31")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mtb1c"]
+atlas = ExtResource("32")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pc8vd"]
+atlas = ExtResource("33")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8rq18"]
+atlas = ExtResource("34")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ugt4y"]
+atlas = ExtResource("35")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jhn04"]
+atlas = ExtResource("36")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ygehh"]
+atlas = ExtResource("37")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7vuc4"]
+atlas = ExtResource("38")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_onekn"]
+atlas = ExtResource("39")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gydi3"]
+atlas = ExtResource("40")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hpe5n"]
+atlas = ExtResource("41")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qxluv"]
+atlas = ExtResource("42")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u5y8i"]
+atlas = ExtResource("43")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4uuyi"]
+atlas = ExtResource("44")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tx8fr"]
+atlas = ExtResource("45")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wmn2l"]
+atlas = ExtResource("46")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xa3gu"]
+atlas = ExtResource("47")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ay7qu"]
+atlas = ExtResource("48")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fdina"]
+atlas = ExtResource("49")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aax16"]
+atlas = ExtResource("50")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bsnu0"]
+atlas = ExtResource("50")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kqa5n"]
+atlas = ExtResource("51")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3f6le"]
+atlas = ExtResource("52")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oxng8"]
+atlas = ExtResource("53")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jx43d"]
+atlas = ExtResource("54")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3d1ps"]
+atlas = ExtResource("55")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_05nkt"]
+atlas = ExtResource("56")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kbju2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_15v4u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6om7o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qaa5m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mtb1c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pc8vd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8rq18")
+}],
+"loop": true,
+"name": &"correr",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ugt4y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jhn04")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ygehh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7vuc4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_onekn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gydi3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hpe5n")
+}],
+"loop": true,
+"name": &"default",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qxluv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u5y8i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4uuyi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tx8fr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wmn2l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xa3gu")
+}],
+"loop": true,
+"name": &"inicioC",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ay7qu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fdina")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aax16")
+}],
+"loop": true,
+"name": &"inicioD",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bsnu0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kqa5n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3f6le")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oxng8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jx43d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3d1ps")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_05nkt")
+}],
+"loop": true,
+"name": &"maximo",
+"speed": 8.0
+}]
+
+[node name="tokai teio" type="CharacterBody2D" unique_id=1454333327]
+scale = Vector2(2, 2)
+
+[node name="movimiento" type="AnimatedSprite2D" parent="." unique_id=113778695]
+position = Vector2(32, 32)
+sprite_frames = SubResource("SpriteFrames_dddnv")
+animation = &"maximo"
+
+[node name="pelo" type="AnimatedSprite2D" parent="movimiento" unique_id=1642391936]
+sprite_frames = SubResource("SpriteFrames_kbju2")
+animation = &"maximo"
